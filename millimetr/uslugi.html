@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Услуги — стоматология «Миллиметр»</title>
+<meta name="description" content="Имплантация, виниры, коронки, элайнеры, лечение под микроскопом, гигиена и отбеливание. Цены за единицу. Концепт сайта.">
+<meta name="theme-color" content="#0f1114">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geologica:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f1114'/%3E%3Cpath d='M9 22V10h3v12m4-12v12m3-12h3v12' stroke='%23c9a15a' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/"}}</script>
+</head>
+<body class="inner">
+
+<header class="bar" id="bar">
+  <a class="logo" href="index.html" aria-label="Миллиметр, на главную">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18V6h3v12M11 6v12M15 6h3v12" /></svg>
+    <span>Миллиметр</span>
+  </a>
+  <nav class="nav" aria-label="Разделы">
+    <a href="uslugi.html" aria-current="page">Услуги</a>
+    <a href="vrachi.html">Врачи</a>
+    <a href="ceny.html">Цены</a>
+    <a href="raboty.html">Работы</a>
+    <a href="o-klinike.html">О клинике</a>
+    <a href="kontakty.html">Контакты</a>
+  </nav>
+  <a class="tel" href="tel:+74950000000">+7 495 000-00-00</a>
+  <a class="btn btn-gold btn-sm" href="#book">Записаться</a>
+  <button class="burger" id="burger" aria-label="Меню" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+</header>
+<div class="menu" id="menu" hidden>
+  <a href="uslugi.html">Услуги</a><a href="vrachi.html">Врачи</a><a href="ceny.html">Цены</a><a href="raboty.html">Работы</a><a href="o-klinike.html">О клинике</a><a href="kontakty.html">Контакты</a>
+  <a class="tel" href="tel:+74950000000">+7 495 000-00-00</a>
+</div>
+
+<main id="top">
+<section class="phead">
+  <div class="wrap phead-in">
+    <nav class="crumbs mono" aria-label="Путь"><a href="index.html">Главная</a><span>/</span>Услуги</nav>
+    <h1>Услуги</h1>
+    <p class="lead">Шесть направлений, у&nbsp;каждого свой врач. Цены — за&nbsp;одну единицу. Перед лечением делаем 3D-снимок и&nbsp;пишем план с&nbsp;итоговой суммой</p>
+  </div>
+  <nav class="jump wrap mono" aria-label="Направления">
+    <a href="#implantaciya">Имплантация</a><a href="#viniry">Виниры</a><a href="#koronki">Коронки</a><a href="#elajnery">Элайнеры</a><a href="#lechenie">Лечение</a><a href="#gigiena">Гигиена</a>
+  </nav>
+</section>
+
+<section class="sect light svc-list">
+  <div class="wrap">
+    <article class="srow" id="implantaciya">
+      <div class="srow-img dark-img"><img src="img/implant-in-bone.webp" alt="Имплант с абатментом и коронкой в срезе кости" width="559" height="900"></div>
+      <div class="srow-t">
+        <p class="mono cap">01 · хирург-имплантолог</p>
+        <h2>Имплантация</h2>
+        <p class="srow-d">Возвращаем зуб, не трогая соседние. Ставим по&nbsp;хирургическому шаблону, напечатанному по&nbsp;3D-снимку, поэтому обычно без разрезов и&nbsp;швов</p>
+        <ul class="plist mono">
+          <li><span>Имплант стандарт, Корея</span><b>32 000 ₽</b></li>
+          <li><span>Имплант премиум, Швейцария</span><b>58 000 ₽</b></li>
+          <li><span>Абатмент</span><b>12 000 ₽</b></li>
+          <li><span>Синус-лифтинг</span><b>45 000 ₽</b></li>
+          <li><span>Все зубы на 4 имплантах, одна челюсть</span><b>от 390 000 ₽</b></li>
+        </ul>
+        <a class="more" href="implantaciya.html">Подробнее об имплантации</a>
+      </div>
+    </article>
+
+    <article class="srow" id="viniry">
+      <div class="srow-img"><img src="img/veneers.webp" alt="Шесть керамических виниров" width="900" height="312"></div>
+      <div class="srow-t">
+        <p class="mono cap">02 · ортопед</p>
+        <h2>Виниры</h2>
+        <p class="srow-d">Тонкие керамические накладки на&nbsp;передние зубы. Сначала примеряете будущую улыбку на&nbsp;пластиковом макете, потом делаем керамику</p>
+        <ul class="plist mono">
+          <li><span>Цифровое моделирование улыбки</span><b>12 000 ₽</b></li>
+          <li><span>Винир из керамики E.max</span><b>38 000 ₽</b></li>
+          <li><span>Композитный винир</span><b>28 000 ₽</b></li>
+          <li><span>Примерка макета во рту</span><b>бесплатно</b></li>
+        </ul>
+        <a class="more" href="#book" data-book="1">Записаться к ортопеду</a>
+      </div>
+    </article>
+
+    <article class="srow" id="koronki">
+      <div class="srow-img"><img src="img/crown-molar.webp" alt="Циркониевая коронка жевательного зуба" width="900" height="675"></div>
+      <div class="srow-t">
+        <p class="mono cap">03 · ортопед</p>
+        <h2>Коронки</h2>
+        <p class="srow-d">Сканер вместо слепков, коронка из&nbsp;своей лаборатории. Простую коронку из&nbsp;циркония ставим в&nbsp;день обращения</p>
+        <ul class="plist mono">
+          <li><span>Металлокерамика</span><b>18 000 ₽</b></li>
+          <li><span>Цирконий</span><b>30 000 ₽</b></li>
+          <li><span>Керамика E.max на передний зуб</span><b>36 000 ₽</b></li>
+          <li><span>Вкладка под коронку</span><b>9 500 ₽</b></li>
+        </ul>
+        <a class="more" href="#book" data-book="1">Записаться к ортопеду</a>
+      </div>
+    </article>
+
+    <article class="srow" id="elajnery">
+      <div class="srow-img"><img src="img/aligner-on-arch.webp" alt="Элайнер на модели зубов" width="900" height="395"></div>
+      <div class="srow-t">
+        <p class="mono cap">04 · ортодонт</p>
+        <h2>Элайнеры</h2>
+        <p class="srow-d">Прозрачные капы вместо брекетов. На&nbsp;первой консультации показываем на&nbsp;3D-модели, как зубы будут сдвигаться месяц за&nbsp;месяцем</p>
+        <ul class="plist mono">
+          <li><span>Консультация и 3D-план</span><b>5 000 ₽</b></li>
+          <li><span>Лёгкий случай, до 14 кап</span><b>160 000 ₽</b></li>
+          <li><span>Средний случай, до 30 кап</span><b>240 000 ₽</b></li>
+          <li><span>Ретейнеры после лечения</span><b>18 000 ₽</b></li>
+        </ul>
+        <a class="more" href="raboty.html">Посмотреть результат</a>
+      </div>
+    </article>
+
+    <article class="srow" id="lechenie">
+      <div class="srow-img"><img src="img/tooth-molar.webp" alt="Зуб с корнями" width="547" height="900"></div>
+      <div class="srow-t">
+        <p class="mono cap">05 · терапевт</p>
+        <h2>Лечение под микроскопом</h2>
+        <p class="srow-d">Кариес и каналы при 25-кратном увеличении. Видим трещины и&nbsp;дополнительные каналы, которые пропускают при лечении без микроскопа</p>
+        <ul class="plist mono">
+          <li><span>Пломба при кариесе</span><b>6 500 ₽</b></li>
+          <li><span>Лечение одного канала</span><b>9 000 ₽</b></li>
+          <li><span>Перелечивание канала</span><b>14 000 ₽</b></li>
+          <li><span>Анестезия</span><b>бесплатно</b></li>
+        </ul>
+        <a class="more" href="#book" data-book="3">Записаться к терапевту</a>
+      </div>
+    </article>
+
+    <article class="srow" id="gigiena">
+      <div class="srow-img"><img class="photo" src="img/detail-instruments.webp" alt="Стоматологические инструменты" width="1254" height="1254"></div>
+      <div class="srow-t">
+        <p class="mono cap">06 · терапевт</p>
+        <h2>Гигиена и отбеливание</h2>
+        <p class="srow-d">Ультразвук, порошок и полировка за&nbsp;час. Отбеливаем после чистки, чтобы цвет лёг ровно</p>
+        <ul class="plist mono">
+          <li><span>Профессиональная чистка</span><b>6 000 ₽</b></li>
+          <li><span>Отбеливание в кабинете</span><b>24 000 ₽</b></li>
+          <li><span>Домашнее отбеливание, капы и гель</span><b>16 000 ₽</b></li>
+        </ul>
+        <a class="more" href="#book" data-book="3">Записаться на чистку</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- Запись: жалоба → врач → ближайшее время. data-doc — врач, выбранный сразу -->
+<section class="sect dark" id="book" data-doc="0">
+  <div class="wrap book">
+    <div class="book-l">
+      <h2>Запись</h2>
+      <p class="sub">Выберите, что беспокоит, и мы подберём врача и ближайшее время</p>
+      <div class="chips" role="radiogroup" aria-label="Что беспокоит" id="chips">
+        <button type="button" role="radio" aria-checked="false" data-doc="0">Нет зуба</button>
+        <button type="button" role="radio" aria-checked="false" data-doc="1">Хочу красивую улыбку</button>
+        <button type="button" role="radio" aria-checked="false" data-doc="2">Кривые зубы</button>
+        <button type="button" role="radio" aria-checked="false" data-doc="3">Болит зуб</button>
+        <button type="button" role="radio" aria-checked="false" data-doc="3">Чистка</button>
+      </div>
+      <div class="pick" id="pick">
+        <img id="pDoc" src="img/doctor-1-surgeon.webp" alt="" width="720" height="900">
+        <div><p class="mono cap">Ваш врач</p><p class="pick-n" id="pName">Андрей Соколов</p><p class="pick-r" id="pRole">Хирург-имплантолог</p></div>
+      </div>
+      <p class="mono cap">Ближайшее время</p>
+      <div class="slots" id="slots" role="radiogroup" aria-label="Время приёма"></div>
+    </div>
+
+    <div class="book-r">
+      <div id="bookForm">
+        <form novalidate>
+          <label class="f"><span>Имя</span><input name="name" autocomplete="name" placeholder="Как к вам обращаться"></label>
+          <label class="f"><span>Телефон</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__"></label>
+          <label class="check"><input type="checkbox" name="agree"><span>Даю согласие на обработку персональных данных</span></label>
+          <p class="err" hidden></p>
+          <button class="btn btn-gold wide" type="submit">Записаться</button>
+          <p class="fine">Администратор перезвонит в течение 15 минут, чтобы подтвердить время</p>
+        </form>
+      </div>
+      <div class="ok" id="bookOk" hidden tabindex="-1">
+        <p class="mono cap">Заявка отправлена</p>
+        <h3>Ждём вас</h3>
+        <p class="fine">Так заявка придёт администратору в Telegram (демо):</p>
+        <pre class="tg mono" id="tgMsg"></pre>
+        <button class="btn btn-ghost" type="button" id="again">Новая запись</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+</main>
+
+<footer class="foot sect dark" id="contacts">
+  <div class="wrap foot-grid">
+    <div>
+      <p class="foot-logo">Миллиметр</p>
+      <p>Москва, ул. Пречистенка, 00<br>м. Кропоткинская, 4 минуты пешком</p>
+      <p class="mono">Пн–Сб 9:00–21:00, Вс 10:00–18:00</p>
+    </div>
+    <div>
+      <a class="foot-tel" href="tel:+74950000000">+7 495 000-00-00</a>
+      <ul class="foot-nav">
+        <li><a href="uslugi.html">Услуги</a></li><li><a href="vrachi.html">Врачи</a></li><li><a href="ceny.html">Цены</a></li>
+        <li><a href="raboty.html">Работы и отзывы</a></li><li><a href="o-klinike.html#docs">Документы и лицензия</a></li><li><a href="kontakty.html">Контакты</a></li>
+      </ul>
+    </div>
+    <div class="legal mono">
+      <p>Лицензия на медицинскую деятельность № Л041-00000-77/00000000 (образец)</p>
+      <p>Концепт сайта для портфолио. Клиника, врачи, цены и отзывы вымышлены, фото созданы нейросетью</p>
+    </div>
+  </div>
+  <p class="warn">Имеются противопоказания. Необходима консультация специалиста</p>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="main.js"></script>
+
+</body>
+</html>

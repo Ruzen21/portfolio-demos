@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LUMÉ — салон красоты в Екатеринбурге</title>
+<meta name="description" content="Салон красоты LUMÉ на Вайнера: волосы, ногти, брови и уход. 10 мастеров, работаем с 2015 года. Концепт для портфолио.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/"}}</script>
+</head>
+<body>
+
+<header class="bar" id="bar">
+  <a class="logo" href="#top" aria-label="LUMÉ, на главную">LUMÉ</a>
+  <nav class="menu" aria-label="Разделы">
+    <a class="roll" href="#why">О салоне</a>
+    <a class="roll" href="#packs">Пакеты</a>
+    <a class="roll" href="#works">Работы</a>
+    <a class="roll" href="#reviews">Отзывы</a>
+    <a class="roll" href="#contacts">Контакты</a>
+  </nav>
+  <div class="bar-r">
+    <a class="roll tel" href="#contacts">+7 343 000-00-00</a>
+    <a class="btn lime sm" href="#book" data-magnetic><span class="mag-in">Записаться</span><i class="arr">↗</i></a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="hero-title">
+    <canvas class="scene back" id="sceneBack" aria-hidden="true"></canvas>
+
+    <div class="hero-copy">
+      <p class="where">Екатеринбург · Вайнера, 13</p>
+      <p class="lead">Волосы, ногти, брови и уход за кожей. Десять мастеров, у каждого своё направление и опыт от семи лет</p>
+      <div class="acts">
+        <a class="btn lime" href="#book" data-magnetic><span class="mag-in">Записаться онлайн</span><i class="arr">↗</i></a>
+        <a class="btn ghost" href="#packs" data-magnetic><span class="mag-in">Пакеты услуг</span><small>от 3 500 ₽</small></a>
+      </div>
+    </div>
+
+    <h1 id="hero-title" class="brand"><span class="kicker">Салон красоты</span><span class="word" aria-label="LUMÉ"><span>L</span><span>U</span><span>M</span><span>É</span></span></h1>
+
+    <canvas class="scene front" id="sceneFront" aria-hidden="true"></canvas>
+  </section>
+
+  <section class="why" id="why" aria-labelledby="why-title">
+    <p class="ghost-word" aria-hidden="true">О салоне</p>
+    <img class="blob b-why" src="img/v2-drop-swell.webp" alt="" width="900" height="564" loading="lazy">
+    <h2 id="why-title" class="sr">О салоне</h2>
+    <div class="facts-wrap">
+      <ul class="facts">
+        <li><b>10</b><span>мастеров, у каждого одно направление</span></li>
+        <li><b>2015</b><span>год, с которого мы работаем на Вайнера</span></li>
+        <li><b>2000+</b><span>гостей возвращаются к нам постоянно</span></li>
+      </ul>
+      <img class="drop" src="img/v2-serum-clear.webp" alt="" width="413" height="900" loading="lazy" decoding="async">
+    </div>
+  </section>
+
+  <section class="packs" id="packs" aria-labelledby="packs-title">
+    <p class="ghost-word" aria-hidden="true">Пакеты</p>
+    <img class="blob b-packs" src="img/v2-drop-trilobe.webp" alt="" width="900" height="764" loading="lazy">
+    <div class="sec-head">
+      <h2 id="packs-title" class="sr">Пакеты услуг</h2>
+      <p class="sub">Несколько процедур за один визит. Мастера работают одновременно, поэтому пакет занимает меньше времени, чем те же услуги по отдельности</p>
+      <div class="arrows"><button class="arrow" type="button" data-dir="-1" aria-label="Предыдущий пакет">←</button><button class="arrow" type="button" data-dir="1" aria-label="Следующий пакет">→</button></div>
+    </div>
+    <div class="track" data-carousel data-lenis-prevent tabindex="0" aria-label="Пакеты услуг, листаются горизонтально">
+      <article class="pack">
+        <img class="pack-obj" src="img/v2-polish-closed.webp" alt="" width="455" height="900" loading="lazy">
+        <p class="pack-time">2 ч 30 мин</p>
+        <h3>Маникюр и педикюр</h3>
+        <ul><li>Аппаратный маникюр и педикюр</li><li>Выравнивание и покрытие гель-лаком</li><li>Уход за кутикулой и стопами</li></ul>
+        <div class="pack-foot"><b>4 900 ₽</b><a class="btn sm plain" href="#book" data-pack="Маникюр и педикюр">Выбрать</a></div>
+      </article>
+      <article class="pack">
+        <img class="pack-obj" src="img/v2-serum-closed.webp" alt="" width="413" height="900" loading="lazy">
+        <p class="pack-time">1 ч 30 мин</p>
+        <h3>Уход за волосами</h3>
+        <ul><li>Диагностика кожи головы и длины</li><li>Восстанавливающий уход по типу волос</li><li>Массаж головы и укладка</li></ul>
+        <div class="pack-foot"><b><small>от</small> 3 500 ₽</b><a class="btn sm plain" href="#book" data-pack="Уход за волосами">Выбрать</a></div>
+      </article>
+      <article class="pack hot">
+        <img class="pack-obj wide" src="img/v2-composition.webp" alt="" width="1000" height="765" loading="lazy">
+        <p class="pack-time"><span class="badge">Выбирают чаще всего</span>3 ч 30 мин</p>
+        <h3>Полный образ</h3>
+        <ul><li>Стрижка или укладка</li><li>Маникюр с покрытием</li><li>Коррекция и окрашивание бровей</li><li>Три мастера работают одновременно</li></ul>
+        <div class="pack-foot"><b>8 900 ₽</b><a class="btn sm ink" href="#book" data-pack="Полный образ">Выбрать</a></div>
+      </article>
+      <article class="pack">
+        <img class="pack-obj wide" src="img/v2-cream-closed.webp" alt="" width="900" height="785" loading="lazy">
+        <p class="pack-time">5 часов</p>
+        <h3>День красоты</h3>
+        <ul><li>Уход за лицом по типу кожи</li><li>Уход за волосами и укладка</li><li>Маникюр и педикюр</li><li>Обед и чай между процедурами</li></ul>
+        <div class="pack-foot"><b>14 900 ₽</b><a class="btn sm plain" href="#book" data-pack="День красоты">Выбрать</a></div>
+      </article>
+      <article class="pack">
+        <img class="pack-obj wide" src="img/v2-eyeshadow-closed.webp" alt="" width="900" height="840" loading="lazy">
+        <p class="pack-time">1 ч 30 мин</p>
+        <h3>Брови и ресницы</h3>
+        <ul><li>Архитектура и окрашивание бровей</li><li>Ламинирование ресниц</li><li>Подбор формы под черты лица</li></ul>
+        <div class="pack-foot"><b>3 900 ₽</b><a class="btn sm plain" href="#book" data-pack="Брови и ресницы">Выбрать</a></div>
+      </article>
+      <article class="pack">
+        <img class="pack-obj wide" src="img/v2-drop-lentil.webp" alt="" width="900" height="751" loading="lazy">
+        <p class="pack-time">Два визита</p>
+        <h3>Подготовка к свадьбе</h3>
+        <ul><li>Пробный образ за две недели</li><li>Маникюр накануне</li><li>Причёска и макияж в день свадьбы</li></ul>
+        <div class="pack-foot"><b><small>от</small> 18 000 ₽</b><a class="btn sm plain" href="#book" data-pack="Подготовка к свадьбе">Выбрать</a></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="works" id="works" aria-labelledby="works-title">
+    <p class="ghost-word" aria-hidden="true">Работы</p>
+    <img class="blob b-works" src="img/v2-drop-ribbon.webp" alt="" width="900" height="405" loading="lazy">
+    <div class="sec-head">
+      <h2 id="works-title" class="sr">Работы мастеров</h2>
+      <p class="sub">Снимаем каждую работу при дневном свете, без фильтров и ретуши</p>
+    </div>
+    <div class="gallery">
+      <div class="col col-a">
+        <figure><img src="img/w-n-nude.webp" alt="Нюдовый маникюр, миндальная форма" width="1050" height="1400" loading="lazy"><figcaption><b>Нюд, миндаль</b><span>Маникюр · Марина</span></figcaption></figure>
+        <figure class="sq"><img src="img/w-n-dark.webp" alt="Маникюр с черепаховым дизайном" width="933" height="1400" loading="lazy"><figcaption><b>Черепаховый дизайн</b><span>Маникюр · Ольга</span></figcaption></figure>
+      </div>
+      <div class="col col-b">
+        <figure><img src="img/w-f-ryzhaya.webp" alt="Собранная причёска на рыжих волосах" width="1050" height="1400" loading="lazy"><figcaption><b>Собранная укладка</b><span>Причёски · Анна</span></figcaption></figure>
+        <figure class="sq"><img src="img/w-n-ring.webp" alt="Короткие ногти в молочном оттенке" width="1100" height="733" loading="lazy"><figcaption><b>Молочный оттенок</b><span>Маникюр · Марина</span></figcaption></figure>
+      </div>
+      <div class="col col-c">
+        <figure class="sq"><img src="img/w-n-mauve.webp" alt="Маникюр в лавандовых и серебряных оттенках" width="1100" height="1100" loading="lazy"><figcaption><b>Лаванда и серебро</b><span>Маникюр · Ольга</span></figcaption></figure>
+        <figure><img src="img/w-i-hair.webp" alt="Мастер делает укладку в зале салона" width="933" height="1400" loading="lazy"><figcaption><b>Окрашивание и укладка</b><span>Волосы · Екатерина</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews" aria-labelledby="rev-title">
+    <p class="ghost-word" aria-hidden="true">Отзывы</p>
+    <img class="blob b-reviews" src="img/v2-drop-splash.webp" alt="" width="900" height="698" loading="lazy">
+    <div class="sec-head">
+      <h2 id="rev-title" class="sr">Отзывы гостей</h2>
+      <p class="score"><b>4,9</b><span>612 оценок на Яндекс Картах</span></p>
+      <div class="arrows"><button class="arrow" type="button" data-dir="-1" aria-label="Предыдущий отзыв">←</button><button class="arrow" type="button" data-dir="1" aria-label="Следующий отзыв">→</button></div>
+    </div>
+    <div class="track rev-track" data-carousel data-lenis-prevent tabindex="0" aria-label="Отзывы, листаются горизонтально">
+      <article class="rev">
+        <p class="stars" aria-label="Оценка 5 из 5">★★★★★</p>
+        <p class="q">Пришла на уход для лица и впервые услышала от косметолога не список баночек, а план на три месяца. Через месяц кожа стала ровнее, и подписчицы заметили это раньше меня</p>
+        <footer><span class="ava" aria-hidden="true">АМ</span><div><b>Алина Миронова</b><span>26 лет · блог об уходе за кожей, 48 тыс. читателей</span></div></footer>
+      </article>
+      <article class="rev">
+        <p class="stars" aria-label="Оценка 5 из 5">★★★★★</p>
+        <p class="q">Брала «Полный образ» перед съёмкой. Три мастера работали одновременно, к обеду я была готова. Укладка продержалась до вечера, хотя на набережной был сильный ветер</p>
+        <footer><span class="ava" aria-hidden="true">ВС</span><div><b>Виктория Соколова</b><span>29 лет · блог о стиле и Екатеринбурге, 112 тыс. читателей</span></div></footer>
+      </article>
+      <article class="rev">
+        <p class="stars" aria-label="Оценка 5 из 5">★★★★★</p>
+        <p class="q">Второй год хожу на маникюр к Марине. Покрытие держится три с половиной недели, форма не плывёт. Оттенок подбираем под сезон, дизайн никогда не навязывают</p>
+        <footer><span class="ava" aria-hidden="true">ДК</span><div><b>Дарья Ковалёва</b><span>24 года · блог о ногтях и трендах, 67 тыс. читателей</span></div></footer>
+      </article>
+      <article class="rev">
+        <p class="stars" aria-label="Оценка 5 из 5">★★★★★</p>
+        <p class="q">Два часа на себя для меня редкость, поэтому ценю, что начинают точно в назначенное время. Окрашивание сделали за один визит, без желтизны, и подробно объяснили домашний уход</p>
+        <footer><span class="ava" aria-hidden="true">КО</span><div><b>Ксения Орлова</b><span>30 лет · блог о красоте и материнстве, 85 тыс. читателей</span></div></footer>
+      </article>
+    </div>
+    <p class="concept">Отзывы и блогеры вымышленные, это образец для концепта</p>
+  </section>
+
+  <section class="book" id="book" aria-labelledby="book-title">
+    <div class="book-l">
+      <div class="book-form" id="bookForm">
+        <h2 id="book-title" class="h2">Запись онлайн</h2>
+        <p class="sub">Администратор подтвердит время в течение 15 минут, ежедневно с 9:00 до 21:00</p>
+        <form novalidate>
+          <div class="row2">
+            <label class="field"><span>Имя</span><input name="name" autocomplete="given-name" required placeholder="Как к вам обращаться"></label>
+            <label class="field"><span>Телефон</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="+7 (900) 000-00-00"></label>
+          </div>
+          <label class="field"><span>Услуга</span>
+            <select name="service">
+              <option>Полный образ</option><option>Маникюр и педикюр</option><option>Уход за волосами</option><option>День красоты</option><option>Брови и ресницы</option><option>Подготовка к свадьбе</option><option>Подобрать с администратором</option>
+            </select>
+          </label>
+          <fieldset class="chips"><legend>День</legend>
+            <label><input type="radio" name="day" value="Сегодня"><span>Сегодня</span></label>
+            <label><input type="radio" name="day" value="Завтра" checked><span>Завтра</span></label>
+            <label><input type="radio" name="day" value="other"><span class="pick-label">Выбрать день</span></label>
+            <input class="date" type="date" name="date" aria-label="Дата визита" hidden>
+          </fieldset>
+          <fieldset class="chips"><legend>Время</legend>
+            <label><input type="radio" name="time" value="Утром" checked><span>Утром</span></label>
+            <label><input type="radio" name="time" value="Днём"><span>Днём</span></label>
+            <label><input type="radio" name="time" value="Вечером"><span>Вечером</span></label>
+          </fieldset>
+          <label class="agree"><input type="checkbox" name="agree" required><span>Согласие на обработку персональных данных</span></label>
+          <p class="err" role="alert" hidden></p>
+          <button class="btn lime" type="submit" data-magnetic><span class="mag-in">Отправить заявку</span><i class="arr">↗</i></button>
+        </form>
+      </div>
+      <div class="book-ok" id="bookOk" hidden tabindex="-1">
+        <p class="ok-mark" aria-hidden="true">✓</p>
+        <h2 class="h2">Заявка отправлена</h2>
+        <p class="sub">Администратор перезвонит в течение 15 минут. Так заявка выглядит в Telegram салона:</p>
+        <div class="tg">
+          <p class="tg-head"><span class="tg-ava">L</span><b>LUMÉ · заявки</b><time>сейчас</time></p>
+          <p class="tg-msg" id="tgMsg"></p>
+        </div>
+        <button class="btn ghost" type="button" id="again">Новая заявка</button>
+        <p class="concept">Демо: заявка никуда не отправляется</p>
+      </div>
+    </div>
+    <div class="book-r">
+      <img class="book-img" src="img/w-i-bw.webp" alt="Зал салона: кресла мастеров и зеркала в арках" width="787" height="1400" loading="lazy">
+      <div class="book-card"><b>Вайнера, 13</b><span>Второй этаж, вход со двора. Парковка у здания</span></div>
+      <img class="book-obj" src="img/v2-cream-closed.webp" alt="" width="900" height="785" loading="lazy">
+    </div>
+  </section>
+
+  <section class="contacts" id="contacts" aria-labelledby="ct-title">
+    <h2 id="ct-title" class="sr">Контакты</h2>
+    <div class="ct-grid">
+      <div class="ct"><span>Адрес</span><b>Екатеринбург,<br>ул. Вайнера, 13</b><a class="roll" href="#contacts">Построить маршрут</a></div>
+      <div class="ct"><span>Часы работы</span><b>Ежедневно<br>9:00–21:00</b><p>Последняя запись в 19:30</p></div>
+      <div class="ct"><span>Телефон</span><b><a href="#contacts">+7 343 000-00-00</a></b><p>Telegram и ВКонтакте</p></div>
+      <div class="ct map" aria-hidden="true">
+        <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice"><path d="M-10 70 L410 120 M-10 190 L410 205 M120 -10 L95 270 M290 -10 L300 270 M-10 10 L170 280"/><text x="150" y="104">ул. Вайнера</text><text x="16" y="178">ул. Малышева</text></svg>
+        <span class="pin"></span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <img class="blob b-foot" src="img/v2-drop-petal.webp" alt="" width="900" height="721" loading="lazy">
+  <p class="foot-word" aria-hidden="true">LUMÉ</p>
+  <div class="foot-row">
+    <span>© 2026 LUMÉ</span>
+    <nav aria-label="Разделы внизу"><a class="roll" href="#why">О салоне</a><a class="roll" href="#packs">Пакеты</a><a class="roll" href="#works">Работы</a><a class="roll" href="#reviews">Отзывы</a></nav>
+    <span>Концепт для портфолио. Салон, мастера и отзывы вымышленные. Фото работ: Unsplash</span>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="scene.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

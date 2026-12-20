@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="reference-template" content="guest-polish-2026-11-03"><meta name="robots" content="noindex,nofollow"><meta name="description" content="Выберите загородный дом, проверьте свободные даты и рассчитайте стоимость поездки с дополнительными услугами."><title>Туманный Бор — загородные дома</title><link rel="stylesheet" href="assets/fonts.css"><style>
+/* Layout: photography carries the page. Full-bleed hero with a quiet availability bar, alternating wide house rows, one full-bleed lake band, then the booking desk on paper. Single committed light look with dark moss bands. */
+:root {
+  --stone: #E9EBE6;
+  --paper: #F6F6F3;
+  --ink: #1A1F1B;
+  --moss: #26302A;
+  --moss-soft: #DCE2DA;
+  --lichen: #6F7A6D;
+  --rule: #CBD0C8;
+  --larch: #A9703A;
+  --on-dark: #EEF0EA;
+  --on-dark-muted: #A9B3A6;
+  --serif: "Manrope", "Segoe UI", system-ui, sans-serif;
+  --sans: "Manrope", "Segoe UI", system-ui, sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { background: var(--stone); color: var(--ink); font-family: var(--sans); font-size: 16px; line-height: 1.6; font-weight: 400; -webkit-font-smoothing: antialiased; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 40; background: var(--moss); }
+h1, h2, h3 { font-family: var(--serif); font-weight: 400; margin: 0; line-height: 1.12; text-wrap: balance; }
+h2 { font-size: clamp(2rem, 4.2vw, 3.4rem); }
+h3 { font-size: clamp(1.6rem, 2.6vw, 2.2rem); }
+p { margin: 0; }
+button, input, select, textarea { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--larch); outline-offset: 3px; }
+.num { font-variant-numeric: tabular-nums; }
+img { display: block; max-width: 100%; }
+
+.wrap { max-width: 1280px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+.narrow { max-width: 1080px; }
+.lede { color: var(--lichen); font-size: 1.05rem; max-width: 52ch; }
+.kicker { color: var(--larch); font-size: .95rem; font-weight: 500; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; border: 0; cursor: pointer; text-decoration: none; white-space: nowrap; padding: 15px 28px; font-weight: 500; letter-spacing: .01em; border-radius: 2px; transition: background-color .2s ease, color .2s ease; }
+.btn-ink { background: var(--ink); color: var(--paper); }
+.btn-ink:hover { background: var(--moss); }
+.btn-light { background: var(--paper); color: var(--ink); }
+.btn-light:hover { background: var(--stone); }
+.btn-line { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+.btn-line:hover { background: var(--ink); color: var(--paper); }
+.btn[disabled] { opacity: .4; cursor: not-allowed; }
+.link { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+
+/* Header */
+.top { position: absolute; top: env(safe-area-inset-top, 0px); left: 0; right: 0; z-index: 30; color: var(--on-dark); }
+.top .wrap { display: flex; align-items: center; gap: 32px; padding-block: 22px; }
+.brand { font-family: var(--serif); font-size: 1.35rem; text-decoration: none; color: inherit; white-space: nowrap; }
+.top nav { display: flex; gap: 28px; margin-left: auto; }
+.top nav a { color: inherit; text-decoration: none; font-size: .95rem; opacity: .85; }
+.top nav a:hover { opacity: 1; }
+.top .btn { padding: 11px 20px; }
+.bar { position: fixed; top: env(safe-area-inset-top, 0px); left: 0; right: 0; z-index: 35; background: var(--paper); border-bottom: 1px solid var(--rule); transform: translateY(-110%); transition: transform .35s ease; }
+.bar.show { transform: none; }
+.bar .wrap { display: flex; align-items: center; gap: 24px; padding-block: 12px; }
+.bar .meta { margin-left: auto; color: var(--lichen); font-size: .9rem; }
+@media (max-width: 900px) { .top nav, .bar .meta { display: none; } .top .btn { margin-left: auto; } .bar .btn { margin-left: auto; padding: 10px 16px; } }
+@media (max-width: 400px) {
+  .top .wrap, .bar .wrap { gap: 10px; }
+  .top .brand, .bar .brand { font-size: 1.05rem; }
+  .top .btn, .bar .btn { padding: 10px 12px; font-size: .85rem; }
+}
+
+/* Hero */
+.hero { position: relative; min-height: 560px; height: min(92vh, 900px); color: var(--on-dark); overflow: hidden; background: var(--moss); }
+.hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; animation: settle 2.4s cubic-bezier(.2,.7,.2,1) both; }
+@keyframes settle { from { transform: scale(1.06); } to { transform: scale(1); } }
+@media (prefers-reduced-motion: reduce) { .hero img { animation: none; } }
+.hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(14,18,15,.55) 0%, rgba(14,18,15,0) 26%, rgba(14,18,15,0) 48%, rgba(14,18,15,.78) 100%), linear-gradient(90deg, rgba(14,18,15,.5) 0%, rgba(14,18,15,0) 60%); }
+.hero-copy { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; }
+.hero-copy .wrap { padding-block: 0 140px; display: grid; gap: 18px; }
+.hero h1 { font-size: clamp(2.6rem, 7vw, 6rem); max-width: 12ch; line-height: 1.02; }
+.hero .sub { font-size: clamp(1rem, 1.5vw, 1.15rem); max-width: 44ch; color: var(--on-dark); opacity: .9; }
+
+.avail-bar { position: relative; z-index: 3; margin-top: -84px; }
+.avail-bar form { background: var(--paper); display: grid; grid-template-columns: 1.3fr 1fr 1fr auto; align-items: stretch; box-shadow: 0 24px 60px -30px rgba(20,28,22,.45); }
+.avail-bar .f { padding: 16px 22px; display: grid; gap: 2px; border-right: 1px solid var(--rule); min-width: 0; }
+.avail-bar label { font-size: .8rem; color: var(--lichen); }
+.avail-bar select { border: 0; background: transparent; padding: 2px 0; font-size: 1.05rem; font-weight: 500; cursor: pointer; width: 100%; }
+.avail-bar .f b { font-size: 1.05rem; font-weight: 500; }
+.avail-bar .btn { border-radius: 0; padding-inline: 34px; }
+@media (max-width: 860px) {
+  .avail-bar form { grid-template-columns: 1fr 1fr; }
+  .avail-bar .f:first-child { grid-column: 1 / -1; border-right: 0; border-bottom: 1px solid var(--rule); }
+  .avail-bar .f:nth-child(3) { border-right: 0; }
+  .avail-bar .btn { grid-column: 1 / -1; padding-block: 16px; }
+  .hero-copy .wrap { padding-bottom: 120px; }
+}
+
+/* Intro */
+.section { padding-block: clamp(72px, 10vw, 140px); }
+.intro { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: clamp(32px, 6vw, 96px); align-items: end; }
+.intro .statement { font-family: var(--serif); font-size: clamp(1.7rem, 3.2vw, 2.7rem); line-height: 1.28; }
+.intro .text { display: grid; gap: 28px; }
+.intro figure { margin: 0; }
+.intro figure img { aspect-ratio: 4 / 5; width: 100%; object-fit: cover; }
+.facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; border-top: 1px solid var(--rule); }
+.facts div { padding: 16px 0; border-bottom: 1px solid var(--rule); }
+.facts div:nth-child(odd) { padding-right: 16px; }
+.facts dt { color: var(--lichen); font-size: .85rem; }
+.facts dd { margin: 0; font-weight: 500; }
+@media (max-width: 860px) { .intro { grid-template-columns: 1fr; } .intro figure img { aspect-ratio: 4 / 3; } }
+
+/* Houses */
+.houses-head { display: flex; justify-content: space-between; align-items: end; gap: 24px; flex-wrap: wrap; margin-bottom: clamp(40px, 6vw, 72px); }
+.house { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 80px); align-items: center; }
+.house + .house { margin-top: clamp(64px, 9vw, 128px); }
+.house.flip .ph { order: 2; }
+.house .ph { position: relative; overflow: hidden; }
+.house .ph img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; transition: transform 1.2s cubic-bezier(.2,.7,.2,1); }
+.house .ph:hover img { transform: scale(1.025); }
+@media (prefers-reduced-motion: reduce) { .house .ph img { transition: none; } }
+.house .body { display: grid; gap: 22px; }
+.house .kind { color: var(--lichen); }
+.specs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-block: 1px solid var(--rule); }
+.specs div { padding: 14px 0; }
+.specs div + div { padding-left: 16px; border-left: 1px solid var(--rule); }
+.specs dt { color: var(--lichen); font-size: .82rem; }
+.specs dd { margin: 0; font-weight: 500; }
+.house ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.house li { padding-left: 22px; position: relative; }
+.house li::before { content: ""; position: absolute; left: 0; top: .78em; width: 12px; height: 1px; background: var(--larch); }
+.house .foot { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.price { font-family: var(--serif); font-size: 1.6rem; }
+.price small { font-family: var(--sans); font-size: .9rem; color: var(--lichen); }
+.weekend { font-size: .9rem; color: var(--lichen); }
+@media (max-width: 860px) { .house { grid-template-columns: 1fr; } .house.flip .ph { order: 0; } }
+
+/* Lake band */
+.band { position: relative; min-height: 520px; height: 78vh; max-height: 760px; color: var(--on-dark); overflow: hidden; }
+.band img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.band::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(14,18,15,.62), rgba(14,18,15,.1) 70%); }
+.band .wrap { position: relative; z-index: 2; height: 100%; display: flex; align-items: center; }
+.band p { font-family: var(--serif); font-size: clamp(1.8rem, 4vw, 3.2rem); line-height: 1.22; max-width: 18ch; }
+
+/* Experiences */
+.exp { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(20px, 3vw, 40px); margin-top: clamp(36px, 5vw, 60px); }
+.exp figure { margin: 0; display: grid; gap: 16px; }
+.exp img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+.exp figure:nth-child(2) { margin-top: clamp(0px, 6vw, 80px); }
+.exp figcaption { display: grid; gap: 6px; }
+.exp figcaption b { font-family: var(--serif); font-weight: 400; font-size: 1.4rem; }
+.exp figcaption span { color: var(--lichen); }
+@media (max-width: 860px) { .exp { grid-template-columns: 1fr; } .exp figure:nth-child(2) { margin-top: 0; } .exp img { aspect-ratio: 4 / 3; } }
+
+/* Booking desk */
+#booking { background: var(--paper); }
+.book-head { display: grid; gap: 14px; margin-bottom: 44px; }
+.book-grid { display: grid; grid-template-columns: minmax(0, 1fr) 400px; gap: 48px; align-items: start; }
+@media (max-width: 1040px) { .book-grid { grid-template-columns: minmax(0, 1fr); } }
+.book-grid > * { min-width: 0; }
+#calWrap, .desk { scroll-margin-top: calc(env(safe-area-inset-top, 0px) + 100px); }
+.tabs { display: flex; gap: 0; border-bottom: 1px solid var(--rule); margin-bottom: 26px; overflow-x: auto; }
+.tab { border: 0; background: none; padding: 12px 0; margin-right: 32px; cursor: pointer; color: var(--lichen); border-bottom: 2px solid transparent; margin-bottom: -1px; white-space: nowrap; font-size: 1rem; }
+.tab[aria-pressed="true"] { color: var(--ink); border-bottom-color: var(--ink); }
+.tab small { color: var(--lichen); margin-left: 6px; }
+.cal-bar { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 18px; flex-wrap: wrap; }
+.cal-nav { display: flex; gap: 8px; }
+.icon-btn { width: 42px; height: 42px; border-radius: 50%; border: 1px solid var(--rule); background: var(--paper); cursor: pointer; font-size: 1.1rem; display: grid; place-items: center; }
+.icon-btn:hover:not([disabled]) { border-color: var(--ink); }
+.icon-btn[disabled] { opacity: .3; cursor: default; }
+.months { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px; }
+@media (max-width: 700px) { .months { grid-template-columns: minmax(0, 1fr); } .months .month:nth-child(2) { display: none; } }
+.month h4 { font-family: var(--serif); font-weight: 400; font-size: 1.3rem; margin: 0 0 14px; }
+.wd, .days { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); }
+.wd span { font-size: .78rem; color: var(--lichen); text-align: center; padding-bottom: 8px; }
+.day { position: relative; border: 0; background: none; cursor: pointer; min-height: 56px; padding: 7px 0 5px; display: grid; align-content: start; justify-items: center; gap: 2px; }
+.day .d { font-size: 1rem; font-weight: 500; }
+.day .p { font-size: .7rem; color: var(--lichen); font-variant-numeric: tabular-nums; }
+.day:hover:not([disabled]):not(.is-busy) { background: var(--moss-soft); }
+.day[disabled] { cursor: default; opacity: .3; }
+.day[disabled] .p { visibility: hidden; }
+.day.is-busy { color: var(--rule); cursor: default; }
+.day.is-busy .d { text-decoration: line-through; text-decoration-thickness: 1px; color: #A7AEA4; }
+.day.is-busy .p { visibility: hidden; }
+.day.is-today .d { text-decoration: underline; text-underline-offset: 4px; }
+.day.in-range { background: var(--moss-soft); }
+.day.is-start, .day.is-end { background: var(--moss); color: var(--on-dark); }
+.day.is-start .p, .day.is-end .p { color: var(--on-dark-muted); }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 18px; font-size: .85rem; color: var(--lichen); }
+.legend i { display: inline-block; width: 12px; height: 12px; vertical-align: -1px; margin-right: 8px; }
+.lg-sel { background: var(--moss); }
+.lg-range { background: var(--moss-soft); }
+.lg-busy { text-decoration: line-through; color: #A7AEA4; }
+.hint { min-height: 1.6em; margin-top: 12px; font-size: .95rem; color: #9A3F28; }
+.hint.ok { color: var(--lichen); }
+
+
+.desk { background: var(--stone); padding: 30px; display: grid; gap: 20px; position: sticky; top: calc(env(safe-area-inset-top, 0px) + 88px); }
+@media (max-width: 1040px) { .desk { position: static; } }
+.desk h3 { font-size: 1.6rem; }
+.row { display: flex; justify-content: space-between; align-items: center; gap: 14px; }
+.dates { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid var(--rule); background: var(--paper); }
+.dates div { padding: 12px 14px; display: grid; }
+.dates div + div { border-left: 1px solid var(--rule); }
+.dates small { color: var(--lichen); font-size: .8rem; }
+.dates b { font-weight: 500; }
+.stepper { display: inline-flex; align-items: center; gap: 2px; border: 1px solid var(--rule); background: var(--paper); }
+.stepper { flex-shrink: 0; }
+.stepper button { width: 36px; height: 36px; border: 0; background: none; cursor: pointer; font-size: 1.1rem; }
+.stepper button:hover:not([disabled]) { background: var(--moss-soft); }
+.stepper button[disabled] { opacity: .3; cursor: default; }
+.stepper output { min-width: 24px; text-align: center; font-weight: 500; font-variant-numeric: tabular-nums; }
+.extras { display: grid; gap: 12px; padding-top: 4px; }
+.extra { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.extra label { display: flex; gap: 12px; align-items: flex-start; cursor: pointer; min-width: 0; }
+.extra input[type="checkbox"] { width: 18px; height: 18px; margin-top: 3px; accent-color: var(--moss); flex: none; }
+.extra small { display: block; color: var(--lichen); font-size: .84rem; }
+.receipt { border-top: 1px solid var(--rule); padding-top: 16px; display: grid; gap: 7px; font-size: .95rem; }
+.receipt .row span:first-child { color: var(--lichen); }
+.receipt .disc span:last-child { color: var(--moss); font-weight: 500; }
+.total { border-top: 1px solid var(--ink); padding-top: 14px; margin-top: 6px; }
+.total span:first-child { color: var(--ink) !important; }
+.total b { font-family: var(--serif); font-weight: 400; font-size: 2rem; }
+.small { font-size: .88rem; color: var(--lichen); }
+.form { display: grid; gap: 14px; }
+.field { display: grid; gap: 5px; }
+.field label, .field legend { font-size: .85rem; color: var(--lichen); }
+.field input:not([type="radio"]), .field textarea { border: 0; border-bottom: 1px solid var(--rule); padding: 10px 0; background: transparent; width: 100%; min-width: 0; border-radius: 0; }
+.field input:not([type="radio"]):focus, .field textarea:focus { border-bottom-color: var(--ink); outline: none; }
+fieldset.field { border: 0; padding: 0; margin: 0; min-width: 0; }
+.radios { display: flex; flex-wrap: wrap; gap: 6px; }
+.radios label { cursor: pointer; position: relative; }
+.radios input { position: absolute; width: 1px; height: 1px; margin: 0; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.radios span { display: inline-block; padding: 7px 14px; border: 1px solid var(--rule); font-size: .9rem; background: var(--paper); }
+.radios input:checked + span { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.radios input:focus-visible + span { outline: 2px solid var(--larch); outline-offset: 2px; }
+.success { display: grid; gap: 14px; }
+.success pre { white-space: pre-wrap; word-break: break-word; font-family: var(--sans); font-size: .9rem; background: var(--paper); border: 1px solid var(--rule); padding: 14px; margin: 0; }
+@media (max-width: 400px) {
+  .desk { padding: 20px; }
+  .desk .btn { max-width: 100%; padding-inline: 14px; white-space: normal; }
+  .desk .row > :first-child, .extra > span { min-width: 0; overflow-wrap: anywhere; }
+  .receipt .row { align-items: start; }
+  .receipt .row > :last-child { flex-shrink: 0; }
+  .dates div { padding-inline: 10px; }
+}
+
+/* Practical */
+.two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(40px, 7vw, 120px); }
+@media (max-width: 860px) { .two { grid-template-columns: 1fr; } }
+.route { list-style: none; margin: 28px 0 0; padding: 0; display: grid; gap: 0; counter-reset: r; border-top: 1px solid var(--rule); }
+.route li { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 12px; padding: 20px 0; border-bottom: 1px solid var(--rule); counter-increment: r; }
+.route li::before { content: counter(r); font-family: var(--serif); font-size: 1.5rem; color: var(--larch); line-height: 1.2; }
+.route b { font-weight: 500; display: block; }
+.route p { color: var(--lichen); font-size: .95rem; }
+.faq { margin-top: 28px; border-top: 1px solid var(--rule); }
+details { border-bottom: 1px solid var(--rule); padding-block: 20px; }
+summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 16px; font-weight: 500; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; font-family: var(--serif); font-size: 1.4rem; line-height: 1; color: var(--lichen); transition: transform .25s; }
+details[open] summary::after { transform: rotate(45deg); }
+details p { margin-top: 10px; color: var(--lichen); max-width: 60ch; }
+
+/* Footer */
+footer { background: var(--moss); color: var(--on-dark); }
+footer .wrap { padding-block: clamp(64px, 9vw, 110px) calc(40px + env(safe-area-inset-bottom, 0px)); display: grid; gap: 48px; }
+.foot-top { display: flex; justify-content: space-between; gap: 32px; flex-wrap: wrap; align-items: end; }
+.foot-top h2 { font-size: clamp(2.4rem, 6vw, 4.6rem); max-width: 12ch; }
+.phone { display: grid; gap: 6px; }
+.phone .n { font-family: var(--serif); font-size: clamp(1.5rem, 3vw, 2.1rem); display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.phone button { font-family: var(--sans); font-size: .85rem; background: transparent; color: var(--on-dark); border: 1px solid rgba(238,240,234,.35); padding: 6px 14px; cursor: pointer; }
+.phone span.m { color: var(--on-dark-muted); font-size: .9rem; }
+.foot-bottom { border-top: 1px solid rgba(238,240,234,.15); padding-top: 22px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: .85rem; color: var(--on-dark-muted); }
+.foot-bottom a { color: var(--on-dark-muted); }
+
+.mobile-cta { position: fixed; left: 0; right: 0; bottom: 0; z-index: 25; display: none; background: var(--paper); border-top: 1px solid var(--rule); padding: 12px max(20px, env(safe-area-inset-right, 0px)) calc(12px + env(safe-area-inset-bottom, 0px)) max(20px, env(safe-area-inset-left, 0px)); align-items: center; justify-content: space-between; gap: 12px; }
+.mobile-cta b { font-family: var(--serif); font-weight: 400; font-size: 1.2rem; }
+.mobile-cta small { display: block; color: var(--lichen); font-size: .8rem; }
+@media (max-width: 860px) { .mobile-cta { display: flex; } .mobile-cta.hide { display: none; } footer .wrap { padding-bottom: calc(110px + env(safe-area-inset-bottom, 0px)); } }
+button:disabled { cursor: default; }
+.preview { background: var(--paper); border-bottom: 1px solid var(--rule); padding: 10px 20px; font-size: .85rem; }
+.site-visual { position: relative; }
+.house img[src$="shalash.jpg"] { object-position: 50% 55%; }
+.house img[src$="barn.jpg"] { object-position: 50% 60%; }
+.house img[src$="prichal.jpg"] { object-position: 50% 78%; }
+.desk, .house .body { overflow-wrap: anywhere; }
+
+</style><link rel="stylesheet" href="assets/guest-polish.css"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'"></head><body><a class="skip-link" href="#booking">Перейти к выбору дат</a>
+<div class="site-visual">
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" data-brand>Туманный Бор</a>
+    <nav aria-label="Разделы">
+      <a href="#houses">Дома</a>
+      <a href="#experience">Услуги</a>
+      <a href="#booking">Даты и цены</a>
+      <a href="#practical">Вопросы</a>
+    </nav>
+    <a class="btn btn-light" href="#booking">Выбрать даты</a>
+  </div>
+</header>
+
+<div class="bar" id="bar" aria-hidden="true">
+  <div class="wrap">
+    <a class="brand" href="#top" data-brand tabindex="-1">Туманный Бор</a>
+    <span class="meta" id="barFree">Свободные даты — в календаре</span>
+    <a class="btn btn-ink" href="#booking" tabindex="-1">Выбрать даты</a>
+  </div>
+</div>
+
+<section class="hero" id="top">
+  <img src="img/hero.jpg" alt="Дом A-frame с панорамным остеклением и террасой среди сосен" fetchpriority="high">
+  <div class="hero-copy">
+    <div class="wrap">
+      <p class="hero-eyebrow">Загородные дома</p><h1>Ваши дни<br>за городом.</h1>
+      <p class="sub">Выберите дом, подходящие даты и детали поездки. Стоимость проживания — сразу на сайте.</p><div class="hero-meta"><span id="heroCount">Дома</span><span>Заявка без оплаты на сайте</span></div>
+    </div>
+  </div>
+</section>
+
+</div>
+<div class="wrap avail-bar">
+  <form id="availForm">
+    <div class="f"><label for="aHouse">Дом</label><select id="aHouse"></select></div>
+    <div class="f"><label for="aGuests">Гостей</label><select id="aGuests"></select></div>
+    <div class="f"><label>Цена за ночь</label><b class="num" id="aPrice">—</b></div>
+    <button class="btn btn-ink" type="submit">Смотреть свободные даты</button>
+  </form>
+</div>
+
+<section class="section" id="about"><div class="wrap intro">
+  <div class="text"><p class="kicker">Выбрать своё</p><h2 class="statement">Сравните дома.<br>Найдите свой.</h2>
+  <p class="intro-note">Вместимость, фотографии и удобства собраны в карточках. Выберите то, что подходит вашей поездке.</p>
+  <dl class="facts"><div><dt>Заезд</dt><dd id="introCheckIn">По условиям дома</dd></div><div><dt>Выезд</dt><dd id="introCheckOut">По условиям дома</dd></div><div><dt>Вместимость</dt><dd id="introGuests">По выбранному дому</dd></div><div><dt>Бронирование</dt><dd>С подтверждением менеджера</dd></div></dl></div>
+  <figure><img src="img/interior.jpg" alt="Интерьер загородного дома — пример оформления" loading="lazy"><figcaption>Детали пространства — в фотографиях каждого дома.</figcaption></figure>
+</div></section>
+
+<section class="section" id="houses" style="padding-top: 0">
+  <div class="wrap">
+    <div class="houses-head">
+      <h2 id="houseCount">Дома</h2>
+      <p class="lede">Фотографии, удобства и стоимость — всё важное для выбора. У каждого дома свой календарь доступности.</p>
+    </div>
+    <p class="small" id="catalogNotice" role="status">Загружаем каталог…</p><div id="houseList"></div>
+  </div>
+</section>
+
+
+
+<section class="section" id="experience"><div class="wrap">
+  <div class="houses-head"><div><p class="kicker">По вашему желанию</p><h2>Дополните свой отдых</h2></div><p class="lede">Доступные услуги зависят от выбранного дома. Добавьте их к поездке при выборе дат.</p></div>
+  <div class="exp"><figure data-experience="banya"><img src="img/banya.jpg" alt="Парная — пример дополнительной услуги" loading="lazy"><figcaption><b id="banyaTitle">Баня</b><span id="banyaPrice"></span></figcaption></figure><figure data-experience="chan"><img src="img/chan.jpg" alt="Чан под открытым небом — пример дополнительной услуги" loading="lazy"><figcaption><b id="chanTitle">Чан</b><span id="chanPrice"></span></figcaption></figure></div>
+</div></section>
+
+<section class="section" id="booking">
+  <div class="wrap">
+    <p class="small">Демонстрационный календарь. Реальная занятость подключается при запуске объекта.</p><div class="book-head">
+      <h2>Даты и цены</h2>
+      <p class="lede">Под каждым днём указана цена ночи. Выберите день заезда, затем день выезда, и итог посчитается сразу.</p>
+    </div>
+    <div class="book-grid">
+      <div id="calWrap">
+        <div class="tabs" id="houseTabs" role="group" aria-label="Дом"></div>
+        <div class="cal-bar">
+          <div class="cal-nav">
+            <button class="icon-btn" id="prevM" aria-label="Предыдущий месяц">‹</button>
+            <button class="icon-btn" id="nextM" aria-label="Следующий месяц">›</button>
+          </div>
+        </div>
+        <div class="months" id="months"></div>
+        <div class="legend">
+          <span><i class="lg-sel"></i>ваши даты</span>
+          <span><span class="lg-busy">12</span> занято</span>
+          <span>от 1 ночи каждый день</span>
+        </div>
+        <p class="hint ok" id="hint" aria-live="polite"></p>
+      </div>
+      <aside class="desk" id="panel" aria-live="polite"><h3>Ваша поездка</h3><p>Загружаем каталог…</p></aside>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="practical"><div class="wrap faq-layout"><div><p class="kicker">Перед поездкой</p><h2>Всё начинается<br>с простого выбора.</h2><p class="lede">Если есть особые пожелания, оставьте их в заявке. Менеджер поможет уточнить детали.</p></div><div class="faq">
+  <details open><summary>Как подтвердить бронирование?</summary><p>Выберите дом, даты и услуги, затем оставьте контакты. Даты будут временно закреплены за вами. Менеджер свяжется с вами и согласует условия подтверждения.</p></details>
+  <details><summary>Нужна ли оплата на сайте?</summary><p>Для отправки заявки оплата не требуется. Условия предоплаты и способ расчёта менеджер согласует с вами напрямую.</p></details>
+  <details><summary>Можно изменить или отменить поездку?</summary><p>Свяжитесь с менеджером. Условия изменения и отмены нужно уточнить до подтверждения бронирования.</p></details>
+  <details><summary>Можно приехать с питомцем?</summary><p id="petPrice">Возможность проживания с питомцем уточните у менеджера до бронирования.</p></details>
+  <details><summary>Как указать детей в заявке?</summary><p>Укажите всех гостей, включая детей. Если нужны особые условия размещения, напишите об этом в комментарии к заявке.</p></details>
+  <details><summary>Возможны ранний заезд и поздний выезд?</summary><p>Если услуга доступна для выбранного дома, отметьте её в заявке. Возможность и время подтверждает менеджер; указанная доплата входит в расчёт.</p></details>
+</div></div></section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <h2 data-brand>Туманный Бор</h2>
+      <div class="phone">
+        <div class="n"><span id="phone">+7 900 000-00-00</span><button type="button" id="copyPhone">Скопировать</button></div>
+        <span class="m" id="workingHours"></span>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>Эталонный демонстрационный сайт. Фотографии и каталог — примеры. Заявки в этой демонстрации не отправляются.</span>
+      <span>Фото: Polina Kuzovkova, Clay Banks, Davide Rotelli, Quinn Simonson, Auroom Wellness, Kris Tian, Kristaps Ungurs, Barnabas Davoti на <a href="https://unsplash.com/license">Unsplash</a></span>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-cta" id="mobileCta">
+  <div><b class="num" id="ctaPrice">—</b><small>за ночь, по каталогу</small></div>
+  <a class="btn btn-ink" href="#booking">Выбрать даты</a>
+</div>
+
+
+<script src="assets/api.js" defer></script>
+<script src="assets/demo-catalog.js" defer></script><script src="assets/demo-mode.js" defer></script><script src="assets/site.js" defer></script>
+
+</body></html>
