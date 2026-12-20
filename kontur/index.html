@@ -1,0 +1,596 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>КОНТУР · Клиника цифровой имплантации и эстетики зубов в Екатеринбурге</title>
+<meta name="description" content="Имплантация зубов по хирургическому 3D-шаблону, керамические виниры, коронки за 1 день из своей лаборатории и лечение под микроскопом 25× в Екатеринбурге.">
+<meta name="theme-color" content="#FCF9F7">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Wix+Madefor+Display:wght@500;600;700&family=Wix+Madefor+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=5">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2305060B'/%3E%3Cpath d='M10 10c2.5-1.5 9.5-1.5 12 0 1.4 3.2.6 7.8-.8 12-1.1 2.2-2.7.5-3.6-2.2-.7-2-2.5-2-3.2 0-.9 2.7-2.5 4.4-3.6 2.2-1.4-4.2-2.2-8.8-.8-12Z' stroke='%23FCF9F7' stroke-width='1.8' fill='none'/%3E%3C/svg%3E">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"}}</script>
+</head>
+<body id="top">
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="index.html" aria-label="Клиника КОНТУР, на главную">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M7 7.5c2-1.3 8-1.3 10 0 1.2 2.6.5 6.4-.7 9.8-.9 1.8-2.2.4-3-1.8-.6-1.7-2-1.7-2.6 0-.8 2.2-2.1 3.6-3 1.8C6.5 13.9 5.8 10.1 7 7.5Z"/></svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-name">КОНТУР</span>
+        <span class="brand-city">Екатеринбург</span>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Основные разделы">
+      <a href="implantaciya.html">Имплантация</a>
+      <a href="uslugi.html">Услуги</a>
+      <a href="raboty.html">Работы</a>
+      <a href="vrachi.html">Врачи</a>
+      <a href="ceny.html">Цены и клиника</a>
+    </nav>
+
+    <div class="topbar-right">
+      <a class="topbar-tel mono" href="tel:+73432894010">+7 (343) 289-40-10</a>
+      <a class="btn btn-primary btn-sm" href="#book">Записаться</a>
+      <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobMenu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mob-menu" id="mobMenu" hidden>
+  <nav aria-label="Мобильное меню">
+    <a href="implantaciya.html">Имплантация</a>
+    <a href="uslugi.html">Услуги и эстетика</a>
+    <a href="raboty.html">Работы до и после</a>
+    <a href="vrachi.html">Врачи и лаборатория</a>
+    <a href="ceny.html">Цены и клиника</a>
+  </nav>
+  <div class="mob-menu-foot">
+    <a class="topbar-tel mono" href="tel:+73432894010" style="display:inline-block">+7 (343) 289-40-10</a>
+    <a class="btn btn-primary btn-sm" href="#book">Записаться онлайн</a>
+  </div>
+</div>
+
+<main>
+  <!-- 1. ПЕРВЫЙ ЭКРАН: 3D-СБОРКА ИМПЛАНТА НА СВЕТЛОМ ПОДИУМЕ -->
+  <section class="hero-stage" id="heroStage" aria-label="Как устроен имплант">
+    <div class="hero-pin">
+      <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+      <div class="hero-fallback" aria-hidden="true">
+        <img src="img/implant-macro.webp?v=3" alt="" width="1200" height="1500">
+      </div>
+
+      <div class="hero-inner">
+        <div class="hero-left" id="heroCopy">
+          <h1>Новый зуб с расчётом до 0,1 мм</h1>
+          <p class="hero-lead">Снимаем КЛКТ на томографе Planmeca, в своей лаборатории (кабинет № 5) печатаем 3D-шаблон со втулкой и ставим имплант через прокол десны за 35 минут. Циркониевую коронку точим на станке Roland за один день.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#book">Записаться за 3 шага</a>
+            <a class="btn btn-outline" href="#calc">Рассчитать стоимость</a>
+          </div>
+          <div class="hero-pillars">
+            <div class="pillar">
+              <strong>КЛКТ и шаблон 0 ₽</strong>
+              <span>входят в имплантацию под ключ</span>
+            </div>
+            <div class="pillar">
+              <strong>Кабинет № 5 за стеной</strong>
+              <span>свой фрезер Roland и печи керамики</span>
+            </div>
+            <div class="pillar">
+              <strong>Договор до лечения</strong>
+              <span>цена фиксируется после снимка</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="assembly-dock" aria-label="Узлы импланта при прокрутке">
+        <div class="assembly-tabs">
+          <button type="button" class="assembly-tab is-active">
+            <span class="at-top"><span class="at-name">1. Кость и КЛКТ</span><span class="at-spec">0,1 мм</span></span>
+            <span class="at-desc">Снимок Planmeca показывает высоту кости до нерва</span>
+          </button>
+          <button type="button" class="assembly-tab">
+            <span class="at-top"><span class="at-name">2. Имплант</span><span class="at-spec">корень</span></span>
+            <span class="at-desc">Титановый стержень входит через прокол по втулке</span>
+          </button>
+          <button type="button" class="assembly-tab">
+            <span class="at-top"><span class="at-name">3. Абатмент</span><span class="at-spec">у десны</span></span>
+            <span class="at-desc">Опора под форму вашей лунки, не светит серым</span>
+          </button>
+          <button type="button" class="assembly-tab">
+            <span class="at-top"><span class="at-name">4. Винт</span><span class="at-spec">без клея</span></span>
+            <span class="at-desc">Держит зуб без цемента под десной, легко снять</span>
+          </button>
+          <button type="button" class="assembly-tab">
+            <span class="at-top"><span class="at-name">5. Коронка</span><span class="at-spec">цирконий</span></span>
+            <span class="at-desc">Цельный зуб из белого кристалла без металла внутри</span>
+          </button>
+        </div>
+        <div class="assembly-meter" aria-hidden="true">
+          <div class="assembly-meter-row">
+            <strong id="assemblyPct">0%</strong>
+            <span>сборка при прокрутке</span>
+          </div>
+          <div class="assembly-bar"><span id="assemblyBar"></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. ШЕСТЬ НАПРАВЛЕНИЙ: КРУПНЫЕ НАГЛЯДНЫЕ ФОТО-КАРТОЧКИ -->
+  <section class="sect" id="services">
+    <div class="wrap">
+      <div class="sect-head">
+        <h2>Шесть направлений под одной крышей</h2>
+        <p class="sect-sub">У каждого профиля свой специалист. На карточках указана стартовая цена с работой врача, материалами и анестезией.</p>
+      </div>
+
+      <div class="bento-services">
+        <a class="scard scard-hero" href="implantaciya.html">
+          <img src="img/implant-macro.webp?v=3" alt="Хирургический 3D-шаблон с титановыми втулками на модели челюсти и циркониевая коронка" width="1200" height="1500" style="object-position:center 48%">
+          <div class="scard-top">
+            <span class="price-pill">74 000 ₽ под ключ</span>
+            <span class="time-pill">35–40 минут на установку</span>
+          </div>
+          <div class="scard-body">
+            <h3>Имплантация по 3D-шаблону</h3>
+            <p>КЛКТ на Planmeca, печать шаблона в кабинете № 5, имплант Osstem или Straumann и циркониевая коронка на винте.</p>
+          </div>
+        </a>
+
+        <a class="scard scard-tall" href="uslugi.html#viniry">
+          <img src="img/smile-veneers.webp?v=3" alt="Пациентка клиники КОНТУР после установки керамических виниров" width="1200" height="900">
+          <div class="scard-top">
+            <span class="price-pill">32 000 ₽ за винир</span>
+            <span class="time-pill">примерка до обточки</span>
+          </div>
+          <div class="scard-body">
+            <h3>Керамические виниры E.max</h3>
+            <p>Сначала переносим на зубы примерочный макет Mock-up без спиливания эмали, затем точим керамику 0,3–0,4 мм.</p>
+          </div>
+        </a>
+
+        <a class="scard scard-compact" href="uslugi.html#koronki">
+          <img src="img/detail-crown-tweezers.webp?v=3" alt="Готовая циркониевая коронка в пинцете техника над моделью челюсти" width="1000" height="1000" loading="lazy">
+          <div class="scard-top">
+            <span class="price-pill">от 24 000 ₽</span>
+            <span class="time-pill">утром скан · вечером зуб</span>
+          </div>
+          <div class="scard-body">
+            <h3>Коронки за 1 день</h3>
+            <p>Оптический скан 3Shape вместо слепков и выточка на нашем фрезере Roland DWX-52D.</p>
+          </div>
+        </a>
+
+        <a class="scard scard-wide" href="uslugi.html#elajnery">
+          <img src="img/aligner-macro.webp?v=3" alt="Прозрачный элайнер, футляр и 3D-модель зубного ряда на столе ортодонта" width="1200" height="900" loading="lazy">
+          <div class="scard-top">
+            <span class="price-pill">от 165 000 ₽ за курс</span>
+            <span class="time-pill">осмотр раз в 6 недель</span>
+          </div>
+          <div class="scard-body">
+            <h3>Прозрачные элайнеры</h3>
+            <p>Съёмные капы с пошаговым 3D-роликом движения каждого зуба ещё до начала курса.</p>
+          </div>
+        </a>
+
+        <a class="scard scard-wide" href="uslugi.html#mikroskop">
+          <img src="img/clinic-room.webp?v=3" alt="Лечебный кабинет клиники КОНТУР с потолочным микроскопом Carl Zeiss" width="1200" height="900" loading="lazy">
+          <div class="scard-top">
+            <span class="price-pill">от 7 500 ₽</span>
+            <span class="time-pill">Carl Zeiss 25×</span>
+          </div>
+          <div class="scard-body">
+            <h3>Лечение под микроскопом</h3>
+            <p>Лечим кариес с сохранением живых тканей, перелечиваем узкие каналы с кистами и достаём старые штифты.</p>
+          </div>
+        </a>
+
+        <a class="scard scard-compact" href="uslugi.html#gigiena">
+          <img src="img/detail-shade.webp?v=3" alt="Подбор оттенка эмали по шкале Vita при дневном свете" width="1000" height="1000" loading="lazy">
+          <div class="scard-top">
+            <span class="price-pill">6 500 ₽</span>
+            <span class="time-pill">тёплая вода 39 °C</span>
+          </div>
+          <div class="scard-body">
+            <h3>Гигиена эритритолом и Zoom 4</h3>
+            <p>Чистка мелким порошком без боли на чувствительных шейках и безопасная гигиена вокруг имплантов.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. БЫЛО И СТАЛО: ФОТОРЕАЛИСТИЧНЫЙ СЛАЙДЕР + 3D-ПЛАН -->
+  <section class="sect sect-warm" id="results">
+    <div class="wrap">
+      <div class="ba-toolbar">
+        <div>
+          <h2>Результат видно сразу</h2>
+          <p class="sect-sub" style="margin-top:8px">Потяните ползунок влево или вправо, чтобы сравнить исходное состояние и итог лечения.</p>
+        </div>
+        <div class="seg-tabs" role="tablist" aria-label="Примеры работ">
+          <button type="button" role="tab" aria-selected="true" data-ba-case="smile">Щель и 6 виниров E.max</button>
+          <button type="button" role="tab" aria-selected="false" data-ba-case="crowns">Замена 4 старых коронок</button>
+        </div>
+      </div>
+
+      <div class="ba-wrap">
+        <div class="ba-stage" id="baStage" style="--split:50%">
+          <img id="baImgAfter" src="img/case-smile-after.webp?v=3" alt="После лечения: закрыта щель, выровнена дуга и установлены тонкие керамические виниры" width="1600" height="900">
+          <div class="ba-before">
+            <img id="baImgBefore" src="img/case-smile-before.webp?v=3" alt="До лечения: диастема между центральными резцами и неровный край эмали" width="1600" height="900">
+          </div>
+          <span class="ba-badge left">До лечения</span>
+          <span class="ba-badge right">После</span>
+          <div class="ba-line" aria-hidden="true">
+            <span class="ba-knob">
+              <svg viewBox="0 0 24 24"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5"/></svg>
+            </span>
+          </div>
+          <input class="ba-range" type="range" min="0" max="100" value="50" aria-label="Ползунок сравнения до и после">
+        </div>
+
+        <div class="ba-meta">
+          <div class="ba-meta-item">
+            <span>Как проходило лечение</span>
+            <strong id="baDesc" style="font-size:15px;font-weight:500">За 5 месяцев на элайнерах свели центральные резцы без спиливания здоровых стенок, затем после примерки Mock-up поставили 6 тонких виниров E.max оттенка A1.</strong>
+          </div>
+          <div class="ba-meta-item">
+            <span>Срок и визиты</span>
+            <strong id="baTerm">7 месяцев · 6 визитов</strong>
+          </div>
+          <div class="ba-meta-item">
+            <span>Лечащие врачи</span>
+            <strong id="baDoc">А. Лебедева, Е. Морозова</strong>
+          </div>
+          <div class="ba-meta-item">
+            <span>Сумма по договору</span>
+            <strong id="baCost">387 000 ₽</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. СВОЯ ЛАБОРАТОРИЯ В КАБИНЕТЕ № 5 И ОБОРУДОВАНИЕ -->
+  <section class="sect sect-dark" id="lab">
+    <div class="wrap">
+      <div class="lab-grid">
+        <div>
+          <div class="lab-figure">
+            <img src="img/clinic-lab.webp?v=3" alt="Зуботехническая лаборатория клиники КОНТУР: фрезерный станок Roland DWX-52D, печь для керамики и рабочее место техника" width="1200" height="900" loading="lazy">
+          </div>
+          <p class="lab-caption">Кабинет № 5 на Бориса Ельцина, 6: старший зубной техник Дмитрий Волков работает в одном коридоре с врачами и сам выходит к креслу подобрать оттенок эмали при дневном свете.</p>
+        </div>
+
+        <div>
+          <h2>На каком оборудовании работаем</h2>
+          <p class="sect-sub" style="margin-top:10px">Весь цикл собран внутри одной клиники: от компьютерной томографии до фрезеровки циркония и вакуумной стерилизации инструментов.</p>
+          <div class="equip-grid">
+            <article class="equip-card">
+              <span class="equip-tag">Томография · шаг 0,1 мм</span>
+              <h3>Planmeca ProMax 3D</h3>
+              <p>Снимок за 14 секунд показывает плотность кости, корни, пазухи и ход нижнечелюстного нерва до операции.</p>
+            </article>
+            <article class="equip-card">
+              <span class="equip-tag">Кабинет № 5 · коронка за 1 день</span>
+              <h3>Фрезер Roland DWX-52D</h3>
+              <p>Пятиосевой станок и печь Ivoclar вытачивают и спекают коронки и вкладки без отправки заказов курьерам.</p>
+            </article>
+            <article class="equip-card">
+              <span class="equip-tag">Терапия и ортопедия · 25×</span>
+              <h3>Оптика Carl Zeiss</h3>
+              <p>Потолочные микроскопы стоят в лечебных кабинетах для поиска узких каналов и бережной обработки эмали.</p>
+            </article>
+            <article class="equip-card">
+              <span class="equip-tag">ЦСО · контроль каждого цикла</span>
+              <h3>Автоклавы Melag B+</h3>
+              <p>Наконечники и боры проходят вакуумную стерилизацию и вскрываются из крафт-пакета со штрихкодом при вас.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <div class="space-strip">
+        <div class="space-item">
+          <figure><img src="img/clinic-room.webp?v=3" alt="Терапевтический кабинет с микроскопом" width="1600" height="900" loading="lazy"></figure>
+          <figcaption>Лечебный кабинет с оптикой 25×</figcaption>
+        </div>
+        <div class="space-item">
+          <figure><img src="img/clinic-ct.webp?v=3" alt="Кабинет 3D-томографии" width="1600" height="900" loading="lazy"></figure>
+          <figcaption>Кабинет 3D-томографии КЛКТ</figcaption>
+        </div>
+        <div class="space-item">
+          <figure><img src="img/clinic-sterilization.webp?v=3" alt="Стерилизационный блок класса B" width="1600" height="900" loading="lazy"></figure>
+          <figcaption>Стерилизация в индивидуальных пакетах</figcaption>
+        </div>
+        <div class="space-item">
+          <figure><img src="img/clinic-reception.webp?v=3" alt="Тихая зона ожидания без больничного запаха" width="1600" height="900" loading="lazy"></figure>
+          <figcaption>Тихая гостиная и парковка у входа</figcaption>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. ИНТЕРАКТИВНЫЙ КАЛЬКУЛЯТОР «ЗУБ ПОД КЛЮЧ» -->
+  <section class="sect" id="calc">
+    <div class="wrap">
+      <div class="sect-head">
+        <h2>Сколько стоит зуб под ключ</h2>
+        <p class="sect-sub">Соберите предварительную смету онлайн. В расчёт сразу включены 3D-снимок, хирургический шаблон, имплант, абатмент, коронка и работа врачей.</p>
+      </div>
+
+      <div class="calc-layout">
+        <form class="calc-controls" id="calcForm">
+          <fieldset class="calc-group">
+            <legend class="calc-label">Количество восстанавливаемых зубов</legend>
+            <div class="stepper-row">
+              <div class="stepper">
+                <button type="button" data-step="-1" aria-label="Уменьшить количество">−</button>
+                <output id="calcCount" aria-live="polite">1</output>
+                <button type="button" data-step="1" aria-label="Увеличить количество">+</button>
+              </div>
+              <span style="font-size:14px;color:var(--stone)">от 1 до 8 единиц в одном плане</span>
+            </div>
+          </fieldset>
+
+          <fieldset class="calc-group">
+            <legend class="calc-label">Система импланта</legend>
+            <label class="radio-card">
+              <input type="radio" name="imp" value="34000" checked>
+              <span>
+                <strong>Osstem · Южная Корея</strong>
+                <small>Надёжная классика для стандартного объёма кости, пожизненная гарантия завода</small>
+              </span>
+              <span class="rc-price">34 000 ₽</span>
+            </label>
+            <label class="radio-card">
+              <input type="radio" name="imp" value="58000">
+              <span>
+                <strong>Straumann · Швейцария</strong>
+                <small>Ускоренное приживление за 6–8 недель, подходит для сложных случаев и зоны улыбки</small>
+              </span>
+              <span class="rc-price">58 000 ₽</span>
+            </label>
+          </fieldset>
+
+          <fieldset class="calc-group">
+            <legend class="calc-label">Постоянная коронка</legend>
+            <label class="radio-card">
+              <input type="radio" name="crown" value="26000" checked>
+              <span>
+                <strong>Цельный цирконий Multi-layer</strong>
+                <small>Высокая прочность для жевательных зубов и плавный переход оттенка у десны</small>
+              </span>
+              <span class="rc-price">26 000 ₽</span>
+            </label>
+            <label class="radio-card">
+              <input type="radio" name="crown" value="34000">
+              <span>
+                <strong>Прессованная керамика E.max</strong>
+                <small>Живая прозрачность режущего края для передних зубов в зоне улыбки</small>
+              </span>
+              <span class="rc-price">34 000 ₽</span>
+            </label>
+          </fieldset>
+
+          <label class="check-card">
+            <span class="check-card-left">
+              <input type="checkbox" name="bone" value="42000">
+              <span>Добавить костную пластику (если зуб удалён больше года назад)</span>
+            </span>
+            <span class="mono" style="font-size:14px;font-weight:500">+42 000 ₽</span>
+          </label>
+        </form>
+
+        <div class="calc-summary" aria-live="polite">
+          <div class="calc-summary-head">
+            <span>Ориентировочная смета под ключ</span>
+            <span class="calc-badge-free">КЛКТ и шаблон 0 ₽</span>
+          </div>
+          <div class="calc-total" id="calcTotal">74 000 ₽</div>
+          <ul class="calc-breakdown" id="calcLines"></ul>
+          <div class="calc-note">
+            <span id="calcTime">Срок: 3–4 месяца</span>
+            <span id="calcVisits" class="mono">4 визита</span>
+          </div>
+          <a class="btn btn-primary btn-wide" href="#book" id="calcToBook">Прикрепить расчёт к записи</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. КОМАНДА ВРАЧЕЙ -->
+  <section class="sect sect-warm" id="doctors">
+    <div class="wrap">
+      <div class="sect-head">
+        <h2>Врачи узкой специализации</h2>
+        <p class="sect-sub">Хирург не ставит пломбы, а терапевт не удаляет восьмёрки. Наведите на портрет, чтобы увидеть врача за работой в кабинете.</p>
+      </div>
+
+      <div class="doctors-grid">
+        <article class="doc-card">
+          <div class="doc-photo">
+            <img src="img/doctor-1-surgeon.webp?v=3" alt="Андрей Соколов, главный врач и хирург-имплантолог" width="720" height="900" loading="lazy">
+            <img class="work-shot" src="img/doctor-1-work.webp?v=3" alt="" width="900" height="600" loading="lazy">
+          </div>
+          <div class="doc-body">
+            <h3>Андрей Соколов</h3>
+            <p class="doc-role">Главный врач, челюстно-лицевой хирург и имплантолог</p>
+            <div class="doc-meta">
+              <span class="doc-exp">стаж 22 года</span>
+              <a class="doc-link" href="#book" data-pick-doc="0">Записаться →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="doc-card">
+          <div class="doc-photo">
+            <img src="img/doctor-2-prosthodontist.webp?v=3" alt="Елена Морозова, стоматолог-ортопед" width="720" height="900" loading="lazy">
+            <img class="work-shot" src="img/doctor-2-work.webp?v=3" alt="" width="900" height="600" loading="lazy">
+          </div>
+          <div class="doc-body">
+            <h3>Елена Морозова</h3>
+            <p class="doc-role">Стоматолог-ортопед: тонкие виниры E.max и коронки на имплантах</p>
+            <div class="doc-meta">
+              <span class="doc-exp">стаж 14 лет</span>
+              <a class="doc-link" href="#book" data-pick-doc="1">Записаться →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="doc-card">
+          <div class="doc-photo">
+            <img src="img/doctor-3-orthodontist.webp?v=3" alt="Анна Лебедева, врач-ортодонт" width="720" height="900" loading="lazy">
+            <img class="work-shot" src="img/doctor-3-work.webp?v=3" alt="" width="900" height="600" loading="lazy">
+          </div>
+          <div class="doc-body">
+            <h3>Анна Лебедева</h3>
+            <p class="doc-role">Врач-ортодонт: исправление прикуса на прозрачных элайнерах</p>
+            <div class="doc-meta">
+              <span class="doc-exp">стаж 9 лет</span>
+              <a class="doc-link" href="#book" data-pick-doc="2">Записаться →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="doc-card">
+          <div class="doc-photo">
+            <img src="img/doctor-4-therapist.webp?v=3" alt="Максим Карпов, терапевт-микроскопист" width="720" height="900" loading="lazy">
+            <img class="work-shot" src="img/doctor-4-work.webp?v=3" alt="" width="900" height="600" loading="lazy">
+          </div>
+          <div class="doc-body">
+            <h3>Максим Карпов</h3>
+            <p class="doc-role">Терапевт-микроскопист: перелечивание каналов под оптикой 25×</p>
+            <div class="doc-meta">
+              <span class="doc-exp">стаж 11 лет</span>
+              <a class="doc-link" href="#book" data-pick-doc="3">Записаться →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. ОНЛАЙН-ЗАПИСЬ ЗА 3 ШАГА БЕЗ РЕГИСТРАЦИИ -->
+  <section class="sect" id="book" data-default-doc="0">
+    <div class="wrap">
+      <div class="sect-head">
+        <h2>Запись на приём за три нажатия</h2>
+        <p class="sect-sub">Без личных кабинетов и долгих звонков: отметьте задачу, выберите свободный час на ближайшие дни и оставьте телефон для подтверждения записи.</p>
+      </div>
+
+      <div class="booking-panel">
+        <div>
+          <p class="step-title">1. С какой задачей вы обращаетесь</p>
+          <div class="chip-row" id="bookChips" role="radiogroup" aria-label="Повод обращения">
+            <button type="button" class="chip-btn" role="radio" aria-checked="true" data-doc="0">Нет зуба / имплант</button>
+            <button type="button" class="chip-btn" role="radio" aria-checked="false" data-doc="1">Виниры или коронка</button>
+            <button type="button" class="chip-btn" role="radio" aria-checked="false" data-doc="2">Выровнять зубы</button>
+            <button type="button" class="chip-btn" role="radio" aria-checked="false" data-doc="3">Болит зуб</button>
+            <button type="button" class="chip-btn" role="radio" aria-checked="false" data-doc="3">Чистка и отбеливание</button>
+          </div>
+
+          <p class="step-title">2. Профильный врач и свободные окна</p>
+          <div class="assigned-doc">
+            <img id="bookDocImg" src="img/doctor-1-surgeon.webp?v=3" alt="Выбранный врач" width="720" height="900">
+            <div>
+              <strong id="bookDocName">Андрей Соколов</strong>
+              <span id="bookDocRole">Главный врач, хирург-имплантолог · стаж 22 года</span>
+            </div>
+          </div>
+
+          <div class="slots-row" id="bookSlots" role="radiogroup" aria-label="Свободное время"></div>
+        </div>
+
+        <div class="book-form-box">
+          <div id="bookFormWrap">
+            <p class="step-title" style="margin-bottom:14px">3. Контакт для подтверждения</p>
+            <div class="attached-calc" id="attachedCalc" hidden>
+              <span>Прикреплён расчёт:</span>
+              <strong id="attachedCalcText"></strong>
+            </div>
+            <form novalidate>
+              <div class="field">
+                <label for="fName">Ваше имя</label>
+                <input id="fName" name="name" type="text" autocomplete="name" placeholder="Александр">
+              </div>
+              <div class="field">
+                <label for="fPhone">Мобильный телефон</label>
+                <input id="fPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__">
+              </div>
+              <label class="consent-row">
+                <input type="checkbox" name="agree" checked>
+                <span>Даю согласие на обработку персональных данных для оформления записи</span>
+              </label>
+              <p class="form-err" id="bookErr" hidden></p>
+              <button class="btn btn-primary btn-wide" type="submit">Подтвердить время визита</button>
+              <p class="form-fine">Администратор пришлёт адрес парковки в Telegram или WhatsApp и не будет беспокоить лишними звонками.</p>
+            </form>
+          </div>
+
+          <div class="ticket-ok" id="bookOkWrap" hidden tabindex="-1">
+            <h3>Время забронировано</h3>
+            <p style="font-size:14.5px;color:var(--stone)">Готовый талон визита:</p>
+            <pre class="ticket-card" id="bookTicket"></pre>
+            <button class="btn btn-outline btn-wide" type="button" id="bookAgain">Оформить ещё одну запись</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">КОНТУР</div>
+        <p>Екатеринбург, ул. Бориса Ельцина, 6 · деловой квартал, 1 этаж<br>Собственная гостевая парковка у главного входа</p>
+        <p class="mono">Пн–Сб 09:00–21:00 · Вс 10:00–18:00</p>
+      </div>
+
+      <div>
+        <a class="foot-tel mono" href="tel:+73432894010">+7 (343) 289-40-10</a>
+        <nav class="foot-nav" aria-label="Разделы в подвале">
+          <a href="implantaciya.html">Имплантация</a>
+          <a href="uslugi.html">Услуги и эстетика</a>
+          <a href="raboty.html">Работы до и после</a>
+          <a href="vrachi.html">Врачи и лаборатория</a>
+          <a href="ceny.html">Прайс-лист</a>
+          <a href="ceny.html#clinic-info">Лицензия и контакты</a>
+        </nav>
+      </div>
+
+      <div>
+        <p>Лицензия Л041-01021-66/00648210 (образец для демонстрационного проекта).</p>
+        <p>Демонстрационный многостраничный сайт-кейс для портфолио: название клиники, расписание и примеры расчётов созданы для показа интерфейса онлайн-записи и 3D-визуализации.</p>
+      </div>
+    </div>
+
+    <div class="foot-bottom">
+      <span>© 2026 Клиника цифровой стоматологии «КОНТУР»</span>
+      <span class="med-notice">Имеются противопоказания. Необходима консультация специалиста.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="main.js?v=5"></script>
+<script src="3d/kit.js"></script>
+<script src="scene.js"></script>
+</body>
+</html>

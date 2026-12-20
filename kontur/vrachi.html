@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Врачи и зуботехническая лаборатория · Клиника КОНТУР Екатеринбург</title>
+<meta name="description" content="Команда врачей клиники КОНТУР: челюстно-лицевой хирург, ортопед, ортодонт и терапевт-микроскопист, а также собственная CAD/CAM лаборатория.">
+<meta name="theme-color" content="#FCF9F7">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Wix+Madefor+Display:wght@500;600;700&family=Wix+Madefor+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=5">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2305060B'/%3E%3Cpath d='M10 10c2.5-1.5 9.5-1.5 12 0 1.4 3.2.6 7.8-.8 12-1.1 2.2-2.7.5-3.6-2.2-.7-2-2.5-2-3.2 0-.9 2.7-2.5 4.4-3.6 2.2-1.4-4.2-2.2-8.8-.8-12Z' stroke='%23FCF9F7' stroke-width='1.8' fill='none'/%3E%3C/svg%3E">
+</head>
+<body id="top">
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="index.html" aria-label="Клиника КОНТУР, на главную">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M7 7.5c2-1.3 8-1.3 10 0 1.2 2.6.5 6.4-.7 9.8-.9 1.8-2.2.4-3-1.8-.6-1.7-2-1.7-2.6 0-.8 2.2-2.1 3.6-3 1.8C6.5 13.9 5.8 10.1 7 7.5Z"/></svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-name">КОНТУР</span>
+        <span class="brand-city">Екатеринбург</span>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Основные разделы">
+      <a href="implantaciya.html">Имплантация</a>
+      <a href="uslugi.html">Услуги</a>
+      <a href="raboty.html">Работы</a>
+      <a href="vrachi.html" aria-current="page">Врачи</a>
+      <a href="ceny.html">Цены и клиника</a>
+    </nav>
+
+    <div class="topbar-right">
+      <a class="topbar-tel mono" href="tel:+73432894010">+7 (343) 289-40-10</a>
+      <a class="btn btn-primary btn-sm" href="#book">Записаться</a>
+      <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobMenu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mob-menu" id="mobMenu" hidden>
+  <nav aria-label="Мобильное меню">
+    <a href="implantaciya.html">Имплантация</a>
+    <a href="uslugi.html">Услуги и эстетика</a>
+    <a href="raboty.html">Работы до и после</a>
+    <a href="vrachi.html" aria-current="page">Врачи и лаборатория</a>
+    <a href="ceny.html">Цены и клиника</a>
+  </nav>
+  <div class="mob-menu-foot">
+    <a class="topbar-tel mono" href="tel:+73432894010" style="display:inline-block">+7 (343) 289-40-10</a>
+    <a class="btn btn-primary btn-sm" href="#book">Записаться онлайн</a>
+  </div>
+</div>
+
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <div class="page-hero-copy">
+        <div class="breadcrumbs"><a href="index.html">Главная</a><span>/</span><span>Врачи и лаборатория</span></div>
+        <h1>Команда врачей и своя лаборатория</h1>
+        <p class="hero-lead">В «КОНТУРЕ» четыре профильных врача и собственная зуботехническая лаборатория в кабинете № 5. Имплантацию и протезирование хирург, ортопед и техник планируют вместе по одному 3D-снимку.</p>
+        <div class="jump-bar" id="docFilter" aria-label="Фильтр врачей по профилю">
+          <button type="button" aria-pressed="true" data-filter="all">Все специалисты</button>
+          <button type="button" aria-pressed="false" data-filter="surgery">Хирургия и имплантация</button>
+          <button type="button" aria-pressed="false" data-filter="ortho">Ортопедия и виниры</button>
+          <button type="button" aria-pressed="false" data-filter="align">Ортодонтия</button>
+          <button type="button" aria-pressed="false" data-filter="micro">Микроскоп и терапия</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sect">
+    <div class="wrap doctors-full">
+      <article class="doc-wide" data-spec="surgery">
+        <div class="doc-photo">
+          <img src="img/doctor-1-surgeon.webp?v=3" alt="Андрей Соколов, главный врач клиники КОНТУР" width="720" height="900">
+          <img class="work-shot" src="img/doctor-1-work.webp?v=3" alt="" width="900" height="600">
+        </div>
+        <div class="doc-wide-body">
+          <h3>Андрей Соколов</h3>
+          <p style="font-weight:500;color:var(--obsidian)">Главный врач, челюстно-лицевой хирург и имплантолог</p>
+          <div class="doc-stats">
+            <div><b>22 года</b><span>клинический стаж</span></div>
+            <div><b>3 100+</b><span>имплантов по 3D-шаблону</span></div>
+          </div>
+          <p>Ведёт хирургический приём в операционной «КОНТУРА»: ставит импланты Osstem и Straumann через прокол десны по навигационному шаблону, проводит одномоментную установку в день удаления корня и закрытый синус-лифтинг. Окончил УГМУ в Екатеринбурге.</p>
+          <div class="doc-wide-actions">
+            <a class="btn btn-primary btn-sm" href="#book" data-pick-doc="0">Записаться к Соколову</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="doc-wide" data-spec="ortho">
+        <div class="doc-photo">
+          <img src="img/doctor-2-prosthodontist.webp?v=3" alt="Елена Морозова, стоматолог-ортопед" width="720" height="900">
+          <img class="work-shot" src="img/doctor-2-work.webp?v=3" alt="" width="900" height="600">
+        </div>
+        <div class="doc-wide-body">
+          <h3>Елена Морозова</h3>
+          <p style="font-weight:500;color:var(--obsidian)">Стоматолог-ортопед: виниры E.max и коронки на имплантах</p>
+          <div class="doc-stats">
+            <div><b>14 лет</b><span>клинический стаж</span></div>
+            <div><b>1 800+</b><span>коронок и виниров E.max</span></div>
+          </div>
+          <p>Отвечает за форму, цвет и правильное смыкание. До обточки переносит на зубы примерочный макет Mock-up, обрабатывает эмаль под микроскопом Carl Zeiss на 0,3–0,4 мм и протезирует на имплантах строго с винтовой фиксацией.</p>
+          <div class="doc-wide-actions">
+            <a class="btn btn-primary btn-sm" href="#book" data-pick-doc="1">Записаться к Морозовой</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="doc-wide" data-spec="align">
+        <div class="doc-photo">
+          <img src="img/doctor-3-orthodontist.webp?v=3" alt="Анна Лебедева, врач-ортодонт" width="720" height="900" loading="lazy">
+          <img class="work-shot" src="img/doctor-3-work.webp?v=3" alt="" width="900" height="600" loading="lazy">
+        </div>
+        <div class="doc-wide-body">
+          <h3>Анна Лебедева</h3>
+          <p style="font-weight:500;color:var(--obsidian)">Врач-ортодонт: прозрачные элайнеры и подготовка к имплантации</p>
+          <div class="doc-stats">
+            <div><b>9 лет</b><span>клинический стаж</span></div>
+            <div><b>420+</b><span>завершённых курсов кап</span></div>
+          </div>
+          <p>Выравнивает прикус взрослым пациентам на съёмных прозрачных капах и освобождает место под имплант, если после давнего удаления соседние коронки наклонились в промежуток. На старте показывает пошаговый 3D-план движения каждого зуба.</p>
+          <div class="doc-wide-actions">
+            <a class="btn btn-primary btn-sm" href="#book" data-pick-doc="2">Записаться к Лебедевой</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="doc-wide" data-spec="micro">
+        <div class="doc-photo">
+          <img src="img/doctor-4-therapist.webp?v=3" alt="Максим Карпов, терапевт-микроскопист" width="720" height="900" loading="lazy">
+          <img class="work-shot" src="img/doctor-4-work.webp?v=3" alt="" width="900" height="600" loading="lazy">
+        </div>
+        <div class="doc-wide-body">
+          <h3>Максим Карпов</h3>
+          <p style="font-weight:500;color:var(--obsidian)">Терапевт-эндодонтист: лечение каналов под микроскопом Carl Zeiss 25×</p>
+          <div class="doc-stats">
+            <div><b>11 лет</b><span>клинический стаж</span></div>
+            <div><b>2 400+</b><span>пролеченных зубов под оптикой</span></div>
+          </div>
+          <p>Ведёт весь приём через операционный микроскоп с коффердамом: перелечивает корневые каналы с кистами, аккуратно извлекает старые штифты и обломки инструментов, готовит опорные зубы под керамические вкладки и коронки.</p>
+          <div class="doc-wide-actions">
+            <a class="btn btn-primary btn-sm" href="#book" data-pick-doc="3">Записаться к Карпову</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- СВОЯ ЛАБОРАТОРИЯ В КАБИНЕТЕ № 5 -->
+  <section class="sect sect-dark">
+    <div class="wrap lab-grid">
+      <div>
+        <div class="lab-figure">
+          <img src="img/detail-scanner.webp?v=3" alt="Внутриротовой 3D-сканер 3Shape TRIOS и цифровая модель челюстей на экране в кабинете клиники" width="1200" height="900" loading="lazy">
+        </div>
+      </div>
+      <div>
+        <h2>Своя лаборатория в кабинете № 5</h2>
+        <p class="sect-sub" style="margin-top:12px">Фрезер Roland DWX-52D и печи для керамики Ivoclar стоят прямо внутри клиники. Старший зубной техник Дмитрий Волков сам выходит к креслу на примерку и подбирает полутон эмали при дневном свете у окна.</p>
+        <div class="lab-facts">
+          <div class="lab-fact">
+            <strong>Оптический скан 3Shape вместо гипсовых слепков</strong>
+            <span>Проводим мини-камерой вдоль зубов без слепочных ложек, файл сразу открывается на компьютере техника за стеной.</span>
+          </div>
+          <div class="lab-fact">
+            <strong>Циркониевая коронка или вкладка за один день</strong>
+            <span>Утром сканируем подготовленный зуб, к вечеру того же дня ставим готовую коронку из собственного фрезера.</span>
+          </div>
+          <div class="lab-fact">
+            <strong>Коррекция оттенка и контакта за 20 минут на месте</strong>
+            <span>Если на примерке хочется смягчить прозрачность режущего края, техник докрашивает и запекает керамику при вас.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ЗАПИСЬ -->
+  <section class="sect" id="book" data-default-doc="0">
+    <div class="wrap">
+      <div class="sect-head">
+        <h2>Запишитесь напрямую к нужному врачу</h2>
+        <p class="sect-sub">Выберите специалиста или задачу, отметьте удобное окно и подтвердите визит без звонков.</p>
+      </div>
+
+      <div class="booking-panel">
+        <div>
+          <p class="step-title">1. Профиль специалиста</p>
+          <div class="chip-row" id="bookChips" role="radiogroup" aria-label="Повод обращения">
+            <button type="button" class="chip-btn" role="radio" aria-checked="true" data-doc="0">Хирург-имплантолог</button>
+            <button type="button" class="chip-btn" role="radio" aria-checked="false" data-doc="1">Стоматолог-ортопед</button>
+            <button type="button" class="chip-btn" role="radio" aria-checked="false" data-doc="2">Врач-ортодонт</button>
+            <button type="button" class="chip-btn" role="radio" aria-checked="false" data-doc="3">Терапевт-микроскопист</button>
+          </div>
+
+          <p class="step-title">2. Врач и свободные часы</p>
+          <div class="assigned-doc">
+            <img id="bookDocImg" src="img/doctor-1-surgeon.webp?v=3" alt="Выбранный врач" width="720" height="900">
+            <div>
+              <strong id="bookDocName">Андрей Соколов</strong>
+              <span id="bookDocRole">Главный врач, хирург-имплантолог · стаж 22 года</span>
+            </div>
+          </div>
+          <div class="slots-row" id="bookSlots" role="radiogroup" aria-label="Свободное время"></div>
+        </div>
+
+        <div class="book-form-box">
+          <div id="bookFormWrap">
+            <p class="step-title" style="margin-bottom:14px">3. Контакт для подтверждения</p>
+            <form novalidate>
+              <div class="field">
+                <label for="fName">Ваше имя</label>
+                <input id="fName" name="name" type="text" autocomplete="name" placeholder="Александр">
+              </div>
+              <div class="field">
+                <label for="fPhone">Мобильный телефон</label>
+                <input id="fPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__">
+              </div>
+              <label class="consent-row">
+                <input type="checkbox" name="agree" checked>
+                <span>Даю согласие на обработку персональных данных для оформления записи</span>
+              </label>
+              <p class="form-err" id="bookErr" hidden></p>
+              <button class="btn btn-primary btn-wide" type="submit">Подтвердить время визита</button>
+              <p class="form-fine">Администратор отправит пропуск на парковку в Telegram или WhatsApp.</p>
+            </form>
+          </div>
+
+          <div class="ticket-ok" id="bookOkWrap" hidden tabindex="-1">
+            <h3>Время забронировано</h3>
+            <p style="font-size:14.5px;color:var(--stone)">Готовый талон визита:</p>
+            <pre class="ticket-card" id="bookTicket"></pre>
+            <button class="btn btn-outline btn-wide" type="button" id="bookAgain">Оформить ещё одну запись</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">КОНТУР</div>
+        <p>Екатеринбург, ул. Бориса Ельцина, 6 · деловой квартал, 1 этаж<br>Собственная гостевая парковка у главного входа</p>
+        <p class="mono">Пн–Сб 09:00–21:00 · Вс 10:00–18:00</p>
+      </div>
+      <div>
+        <a class="foot-tel mono" href="tel:+73432894010">+7 (343) 289-40-10</a>
+        <nav class="foot-nav" aria-label="Разделы в подвале">
+          <a href="implantaciya.html">Имплантация</a>
+          <a href="uslugi.html">Услуги и эстетика</a>
+          <a href="raboty.html">Работы до и после</a>
+          <a href="vrachi.html">Врачи и лаборатория</a>
+          <a href="ceny.html">Прайс-лист</a>
+          <a href="ceny.html#clinic-info">Лицензия и контакты</a>
+        </nav>
+      </div>
+      <div>
+        <p>Лицензия Л041-01021-66/00648210 (образец для демонстрационного проекта).</p>
+        <p>Демонстрационный многостраничный сайт-кейс для портфолио: название клиники, расписание и примеры расчётов созданы для показа интерфейса онлайн-записи и 3D-визуализации.</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Клиника цифровой стоматологии «КОНТУР»</span>
+      <span class="med-notice">Имеются противопоказания. Необходима консультация специалиста.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="main.js?v=5"></script>
+</body>
+</html>

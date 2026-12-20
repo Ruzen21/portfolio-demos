@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Цены, о клинике и контакты · Клиника КОНТУР Екатеринбург</title>
+<meta name="description" content="Прозрачный прайс-лист клиники КОНТУР с поиском по услугам, онлайн-калькулятор имплантации под ключ, лицензия, оборудование и адрес в центре Екатеринбурга.">
+<meta name="theme-color" content="#FCF9F7">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Wix+Madefor+Display:wght@500;600;700&family=Wix+Madefor+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=5">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2305060B'/%3E%3Cpath d='M10 10c2.5-1.5 9.5-1.5 12 0 1.4 3.2.6 7.8-.8 12-1.1 2.2-2.7.5-3.6-2.2-.7-2-2.5-2-3.2 0-.9 2.7-2.5 4.4-3.6 2.2-1.4-4.2-2.2-8.8-.8-12Z' stroke='%23FCF9F7' stroke-width='1.8' fill='none'/%3E%3C/svg%3E">
+</head>
+<body id="top">
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="index.html" aria-label="Клиника КОНТУР, на главную">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M7 7.5c2-1.3 8-1.3 10 0 1.2 2.6.5 6.4-.7 9.8-.9 1.8-2.2.4-3-1.8-.6-1.7-2-1.7-2.6 0-.8 2.2-2.1 3.6-3 1.8C6.5 13.9 5.8 10.1 7 7.5Z"/></svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-name">КОНТУР</span>
+        <span class="brand-city">Екатеринбург</span>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Основные разделы">
+      <a href="implantaciya.html">Имплантация</a>
+      <a href="uslugi.html">Услуги</a>
+      <a href="raboty.html">Работы</a>
+      <a href="vrachi.html">Врачи</a>
+      <a href="ceny.html" aria-current="page">Цены и клиника</a>
+    </nav>
+
+    <div class="topbar-right">
+      <a class="topbar-tel mono" href="tel:+73432894010">+7 (343) 289-40-10</a>
+      <a class="btn btn-primary btn-sm" href="#book">Записаться</a>
+      <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobMenu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mob-menu" id="mobMenu" hidden>
+  <nav aria-label="Мобильное меню">
+    <a href="implantaciya.html">Имплантация</a>
+    <a href="uslugi.html">Услуги и эстетика</a>
+    <a href="raboty.html">Работы до и после</a>
+    <a href="vrachi.html">Врачи и лаборатория</a>
+    <a href="ceny.html" aria-current="page">Цены и клиника</a>
+  </nav>
+  <div class="mob-menu-foot">
+    <a class="topbar-tel mono" href="tel:+73432894010" style="display:inline-block">+7 (343) 289-40-10</a>
+    <a class="btn btn-primary btn-sm" href="#book">Записаться онлайн</a>
+  </div>
+</div>
+
+<main>
+  <section class="page-hero">
+    <div class="wrap page-hero-grid">
+      <div class="page-hero-copy">
+        <div class="breadcrumbs"><a href="index.html">Главная</a><span>/</span><span>Цены и клиника</span></div>
+        <h1>Прайс-лист и устройство клиники</h1>
+        <p class="hero-lead">Все суммы указаны за процедуру целиком: с анестезией, коффердамом и расходными материалами. Помогаем оформить налоговый вычет 13% со всех видов лечения.</p>
+        <div class="jump-bar">
+          <a href="#pricelist">Прайс с поиском</a>
+          <a href="#calc">Калькулятор имплантации</a>
+          <a href="#clinic-info">Клиника, лицензия и адрес</a>
+        </div>
+      </div>
+
+      <div class="page-hero-media">
+        <img src="img/clinic-reception.webp?v=3" alt="Зона ожидания и ресепшен клиники КОНТУР" width="1600" height="900">
+      </div>
+    </div>
+  </section>
+
+  <!-- ПОЛНЫЙ ПРАЙС С ПОИСКОМ И ФИЛЬТРОМ -->
+  <section class="sect" id="pricelist">
+    <div class="wrap">
+      <div class="price-search-bar">
+        <div class="jump-bar" id="priceFilter" style="margin-top:0" aria-label="Категории прайса">
+          <button type="button" aria-pressed="true" data-filter="all">Все разделы</button>
+          <button type="button" aria-pressed="false" data-filter="diag">Диагностика</button>
+          <button type="button" aria-pressed="false" data-filter="imp">Имплантация</button>
+          <button type="button" aria-pressed="false" data-filter="ort">Виниры, коронки и элайнеры</button>
+          <button type="button" aria-pressed="false" data-filter="ter">Микроскоп и гигиена</button>
+        </div>
+
+        <label class="search-box" aria-label="Поиск по услугам">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg>
+          <input id="priceSearch" type="search" placeholder="Найти услугу: например, КЛКТ или винир">
+        </label>
+      </div>
+
+      <p id="priceEmpty" hidden style="padding:24px 0;color:var(--stone);font-size:16px">По этому запросу услуг не найдено. Очистите поле поиска или позвоните нам по номеру +7 (343) 289-40-10.</p>
+
+      <div class="price-groups" id="priceGroups">
+        <section class="pgroup" data-cat="diag">
+          <h3>Диагностика и планирование</h3>
+          <ul class="price-lines" style="margin-bottom:0">
+            <li><span>Очная консультация профильного врача с планом лечения</span><b>2 000 ₽</b></li>
+            <li><span>3D-томография обеих челюстей на Planmeca ProMax 3D (шаг 0,1 мм)</span><b>4 500 ₽</b></li>
+            <li><span>КЛКТ при старте имплантации или протезирования в клинике</span><b>0 ₽</b></li>
+            <li><span>Оптическое 3D-сканирование 3Shape TRIOS вместо слепков</span><b>3 500 ₽</b></li>
+            <li><span>Цифровой проект улыбки и примерка Mock-up на своих зубах</span><b>12 000 ₽</b></li>
+            <li><span>Ортодонтическая 3D-диагностика и план перемещения зубов</span><b>18 000 ₽</b></li>
+          </ul>
+        </section>
+
+        <section class="pgroup" data-cat="imp">
+          <h3>Имплантация и хирургия</h3>
+          <ul class="price-lines" style="margin-bottom:0">
+            <li><span>Имплантация Osstem под ключ (имплант, абатмент, циркониевая коронка)</span><b>74 000 ₽</b></li>
+            <li><span>Имплантация Straumann под ключ с циркониевой коронкой</span><b>98 000 ₽</b></li>
+            <li><span>Хирургический навигационный 3D-шаблон (при лечении под ключ)</span><b>0 ₽</b></li>
+            <li><span>Атравматичное удаление зуба с сохранением костных стенок</span><b>5 500 ₽</b></li>
+            <li><span>Удаление ретинированного зуба мудрости под анестезией</span><b>11 500 ₽</b></li>
+            <li><span>Направленная костная пластика / закрытый синус-лифтинг</span><b>42 000 ₽</b></li>
+          </ul>
+        </section>
+
+        <section class="pgroup" data-cat="ort">
+          <h3>Виниры, коронки и элайнеры</h3>
+          <ul class="price-lines" style="margin-bottom:0">
+            <li><span>Керамический винир E.max с индивидуализацией в своей лаборатории</span><b>32 000 ₽</b></li>
+            <li><span>Рефракторный винир на полевошпатной керамике</span><b>44 000 ₽</b></li>
+            <li><span>Цельноциркониевая коронка Multi-layer за 1 день</span><b>24 000 ₽</b></li>
+            <li><span>Циркониевая коронка на имплант с винтовой фиксацией</span><b>26 000 ₽</b></li>
+            <li><span>Цельнокерамическая коронка E.max (на свой зуб или имплант)</span><b>34 000 ₽</b></li>
+            <li><span>Керамическая вкладка E.max</span><b>21 000 ₽</b></li>
+            <li><span>Временная фрезерованная коронка длительного ношения PMMA</span><b>6 500 ₽</b></li>
+            <li><span>Курс прозрачных элайнеров (лёгкая и средняя коррекция, до 16 пар кап)</span><b>165 000 ₽</b></li>
+            <li><span>Полный курс элайнеров на обе челюсти (сложная коррекция прикуса)</span><b>240 000 ₽</b></li>
+          </ul>
+        </section>
+
+        <section class="pgroup" data-cat="ter">
+          <h3>Лечение под микроскопом и гигиена</h3>
+          <ul class="price-lines" style="margin-bottom:0">
+            <li><span>Лечение кариеса под микроскопом 25× с реставрацией</span><b>7 500–11 000 ₽</b></li>
+            <li><span>Эндодонтическое лечение 1–3 каналов под микроскопом</span><b>14 000–22 000 ₽</b></li>
+            <li><span>Перелечивание каналов с извлечением штифта или вкладки</span><b>от 19 000 ₽</b></li>
+            <li><span>Бережная профгигиена эритритолом в 4 этапа</span><b>6 500 ₽</b></li>
+            <li><span>Гигиена для пациентов с имплантами, винирами или брекетами</span><b>7 200 ₽</b></li>
+            <li><span>Кабинетное отбеливание холодным светом Zoom 4</span><b>28 000 ₽</b></li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </section>
+
+  <!-- КАЛЬКУЛЯТОР -->
+  <section class="sect sect-warm" id="calc">
+    <div class="wrap">
+      <div class="sect-head">
+        <h2>Калькулятор имплантации под ключ</h2>
+        <p class="sect-sub">Рассчитайте бюджет на нужное количество зубов и одним нажатием прикрепите смету к форме записи.</p>
+      </div>
+
+      <div class="calc-layout">
+        <form class="calc-controls" id="calcForm">
+          <fieldset class="calc-group">
+            <legend class="calc-label">Количество восстанавливаемых зубов</legend>
+            <div class="stepper-row">
+              <div class="stepper">
+                <button type="button" data-step="-1" aria-label="Уменьшить количество">−</button>
+                <output id="calcCount" aria-live="polite">1</output>
+                <button type="button" data-step="1" aria-label="Увеличить количество">+</button>
+              </div>
+              <span style="font-size:14px;color:var(--stone)">от 1 до 8 единиц</span>
+            </div>
+          </fieldset>
+
+          <fieldset class="calc-group">
+            <legend class="calc-label">Система импланта</legend>
+            <label class="radio-card">
+              <input type="radio" name="imp" value="34000" checked>
+              <span>
+                <strong>Osstem · Южная Корея</strong>
+                <small>Надёжная классика, пожизненная гарантия завода</small>
+              </span>
+              <span class="rc-price">34 000 ₽</span>
+            </label>
+            <label class="radio-card">
+              <input type="radio" name="imp" value="58000">
+              <span>
+                <strong>Straumann · Швейцария</strong>
+                <small>Ускоренное приживление за 6–8 недель, сплав Roxolid</small>
+              </span>
+              <span class="rc-price">58 000 ₽</span>
+            </label>
+          </fieldset>
+
+          <fieldset class="calc-group">
+            <legend class="calc-label">Постоянная коронка</legend>
+            <label class="radio-card">
+              <input type="radio" name="crown" value="26000" checked>
+              <span>
+                <strong>Цельный цирконий Multi-layer</strong>
+                <small>Высокая прочность и точный оттенок у десны</small>
+              </span>
+              <span class="rc-price">26 000 ₽</span>
+            </label>
+            <label class="radio-card">
+              <input type="radio" name="crown" value="34000">
+              <span>
+                <strong>Прессованная керамика E.max</strong>
+                <small>Живая прозрачность края для передней зоны улыбки</small>
+              </span>
+              <span class="rc-price">34 000 ₽</span>
+            </label>
+          </fieldset>
+
+          <label class="check-card">
+            <span class="check-card-left">
+              <input type="checkbox" name="bone" value="42000">
+              <span>Добавить костную пластику</span>
+            </span>
+            <span class="mono" style="font-size:14px;font-weight:500">+42 000 ₽</span>
+          </label>
+        </form>
+
+        <div class="calc-summary" aria-live="polite">
+          <div class="calc-summary-head">
+            <span>Ориентировочная смета под ключ</span>
+            <span class="calc-badge-free">КЛКТ и шаблон 0 ₽</span>
+          </div>
+          <div class="calc-total" id="calcTotal">74 000 ₽</div>
+          <ul class="calc-breakdown" id="calcLines"></ul>
+          <div class="calc-note">
+            <span id="calcTime">Срок: 3–4 месяца</span>
+            <span id="calcVisits" class="mono">4 визита</span>
+          </div>
+          <a class="btn btn-primary btn-wide" href="#book" id="calcToBook">Прикрепить расчёт к записи</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- О КЛИНИКЕ, ЛИЦЕНЗИЯ И КОНТАКТЫ -->
+  <section class="sect" id="clinic-info">
+    <div class="wrap">
+      <div class="sect-head">
+        <h2>О клинике, стерилизации и документах</h2>
+        <p class="sect-sub">Четыре лечебных кабинета с оптикой Carl Zeiss, операционная, рентген-кабинет с томографом Planmeca ProMax 3D и зуботехническая лаборатория (кабинет № 5) на первом этаже в центре Екатеринбурга.</p>
+      </div>
+
+      <div class="clinic-contacts">
+        <div class="contact-box">
+          <h3 style="margin-bottom:14px">Адрес и режим работы</h3>
+          <dl class="contact-dl">
+            <div><dt>Адрес</dt><dd>Екатеринбург, ул. Бориса Ельцина, 6 (1 этаж, отдельный вход со стороны набережной)</dd></div>
+            <div><dt>Парковка</dt><dd>4 гостевых места за шлагбаумом по госномеру автомобиля (оформляет администратор)</dd></div>
+            <div><dt>Телефон</dt><dd><a class="mono" href="tel:+73432894010" style="text-decoration:none;font-weight:500">+7 (343) 289-40-10</a></dd></div>
+            <div><dt>Часы приёма</dt><dd>Пн–Сб: 09:00–21:00<br>Вс: 10:00–18:00</dd></div>
+          </dl>
+        </div>
+
+        <div class="contact-box">
+          <h3 style="margin-bottom:14px">Безопасность и реквизиты</h3>
+          <dl class="contact-dl">
+            <div><dt>Стерилизация</dt><dd>Автоклавы Melag Vacuklav 41 B+ (Германия): каждый набор наконечников и боров вскрывают из крафт-пакета со штрихкодом цикла при пациенте.</dd></div>
+            <div><dt>Гарантия</dt><dd>15 лет гарантии клиники на работу хирурга и ортопеда при ежегодной профгигиене, пожизненная гарантия завода на титановый имплант.</dd></div>
+            <div><dt>Юр. лицо</dt><dd>ООО «Клиника Контур» · ИНН 6658000000 (демонстрационный образец портфолио)</dd></div>
+            <div><dt>Лицензия</dt><dd class="mono" style="font-size:13.5px">№ Л041-01021-66/00648210</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ЗАПИСЬ -->
+  <section class="sect sect-warm" id="book" data-default-doc="0">
+    <div class="wrap">
+      <div class="sect-head">
+        <h2>Запишитесь онлайн за три шага</h2>
+        <p class="sect-sub">Подтвердим запись в мессенджере и закажем гостевой пропуск на парковку.</p>
+      </div>
+
+      <div class="booking-panel">
+        <div>
+          <p class="step-title">1. С какой задачей вы обращаетесь</p>
+          <div class="chip-row" id="bookChips" role="radiogroup" aria-label="Повод обращения">
+            <button type="button" class="chip-btn" role="radio" aria-checked="true" data-doc="0">Нет зуба / имплант</button>
+            <button type="button" class="chip-btn" role="radio" aria-checked="false" data-doc="1">Виниры или коронка</button>
+            <button type="button" class="chip-btn" role="radio" aria-checked="false" data-doc="2">Выровнять зубы</button>
+            <button type="button" class="chip-btn" role="radio" aria-checked="false" data-doc="3">Лечение или чистка</button>
+          </div>
+
+          <p class="step-title">2. Профильный врач и свободные окна</p>
+          <div class="assigned-doc">
+            <img id="bookDocImg" src="img/doctor-1-surgeon.webp?v=3" alt="Выбранный врач" width="720" height="900">
+            <div>
+              <strong id="bookDocName">Андрей Соколов</strong>
+              <span id="bookDocRole">Главный врач, хирург-имплантолог · стаж 22 года</span>
+            </div>
+          </div>
+          <div class="slots-row" id="bookSlots" role="radiogroup" aria-label="Свободное время"></div>
+        </div>
+
+        <div class="book-form-box">
+          <div id="bookFormWrap">
+            <p class="step-title" style="margin-bottom:14px">3. Контакт для подтверждения</p>
+            <div class="attached-calc" id="attachedCalc" hidden>
+              <span>Прикреплён расчёт:</span>
+              <strong id="attachedCalcText"></strong>
+            </div>
+            <form novalidate>
+              <div class="field">
+                <label for="fName">Ваше имя</label>
+                <input id="fName" name="name" type="text" autocomplete="name" placeholder="Александр">
+              </div>
+              <div class="field">
+                <label for="fPhone">Мобильный телефон</label>
+                <input id="fPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__">
+              </div>
+              <label class="consent-row">
+                <input type="checkbox" name="agree" checked>
+                <span>Даю согласие на обработку персональных данных для оформления записи</span>
+              </label>
+              <p class="form-err" id="bookErr" hidden></p>
+              <button class="btn btn-primary btn-wide" type="submit">Подтвердить время визита</button>
+              <p class="form-fine">Напишем в Telegram или WhatsApp без лишних звонков.</p>
+            </form>
+          </div>
+
+          <div class="ticket-ok" id="bookOkWrap" hidden tabindex="-1">
+            <h3>Время забронировано</h3>
+            <p style="font-size:14.5px;color:var(--stone)">Готовый талон визита:</p>
+            <pre class="ticket-card" id="bookTicket"></pre>
+            <button class="btn btn-outline btn-wide" type="button" id="bookAgain">Оформить ещё одну запись</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">КОНТУР</div>
+        <p>Екатеринбург, ул. Бориса Ельцина, 6 · деловой квартал, 1 этаж<br>Собственная гостевая парковка у главного входа</p>
+        <p class="mono">Пн–Сб 09:00–21:00 · Вс 10:00–18:00</p>
+      </div>
+      <div>
+        <a class="foot-tel mono" href="tel:+73432894010">+7 (343) 289-40-10</a>
+        <nav class="foot-nav" aria-label="Разделы в подвале">
+          <a href="implantaciya.html">Имплантация</a>
+          <a href="uslugi.html">Услуги и эстетика</a>
+          <a href="raboty.html">Работы до и после</a>
+          <a href="vrachi.html">Врачи и лаборатория</a>
+          <a href="ceny.html">Прайс-лист</a>
+          <a href="ceny.html#clinic-info">Лицензия и контакты</a>
+        </nav>
+      </div>
+      <div>
+        <p>Лицензия Л041-01021-66/00648210 (образец для демонстрационного проекта).</p>
+        <p>Демонстрационный многостраничный сайт-кейс для портфолио: название клиники, расписание и примеры расчётов созданы для показа интерфейса онлайн-записи и 3D-визуализации.</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Клиника цифровой стоматологии «КОНТУР»</span>
+      <span class="med-notice">Имеются противопоказания. Необходима консультация специалиста.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="main.js?v=5"></script>
+</body>
+</html>
